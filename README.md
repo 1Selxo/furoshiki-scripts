@@ -78,6 +78,17 @@ On Android most file managers can't open `Android/data`. Copy the files over a U
 from a computer, with `adb push FILE /sdcard/Android/data/io.github.sommepo.furoshiki/files/reader/profiles/`,
 or with a file manager that has been given access to that folder.
 
+## Asking for a game
+
+Check the [open game requests](https://github.com/sommepo/furoshiki-scripts/issues?q=is%3Aissue%20is%3Aopen%20label%3Arequest%20sort%3Areactions-%2B1-desc)
+first. If someone already asked for your game, open that request and vote for it: click 👍 under
+the first post, or click the smiley icon and pick 👍. Only 👍 votes on the first post are counted,
+not comments. If your game is not listed yet,
+[open a new request](https://github.com/sommepo/furoshiki-scripts/issues/new?template=request.yml).
+
+The list is sorted by 👍 votes, with the most-requested games at the top. If you want to write a
+script for a game, the top of the list is a good place to start.
+
 ## Adding a game
 
 Scripts are designed to be written with a coding agent (Claude Code, Codex, Gemini CLI, etc.) on

@@ -1,0 +1,56 @@
+name: Ask for a game
+description: Request a script for a game that does not have one yet.
+title: "Request: "
+labels: ["request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Check existing requests first](https://github.com/sommepo/furoshiki-scripts/issues?q=is%3Aissue%20label%3Arequest).
+        If someone already asked for your game, open that request and vote for it instead of making
+        a new one: click 👍 under the first post, or click the smiley icon and pick 👍. Only 👍
+        votes on the first post are counted, not comments. Votes help decide which games come next.
+
+        Please ask for one game per request.
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      description: The Japanese title, plus the English title if it has one.
+      placeholder: "弟切草 蘇生篇 (Otogirisou)"
+    validations:
+      required: true
+  - type: dropdown
+    id: console
+    attributes:
+      label: Console
+      options:
+        - PlayStation
+        - PlayStation 2
+        - PSP
+        - Dreamcast
+        - Nintendo 3DS
+        - Nintendo DS
+        - PS Vita
+        - Windows
+        - Another one
+    validations:
+      required: true
+  - type: input
+    id: id
+    attributes:
+      label: Game ID
+      description: Shown on the game's page in Furoshiki, if you have the game. Each script is written for one release.
+      placeholder: "SLPS-01645"
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: The game's page on VNDB or another site.
+      placeholder: "https://vndb.org/v661"
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I have the game and can test a script.
