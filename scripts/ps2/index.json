@@ -13,8 +13,8 @@
       "sha256": "2ab5437a5ce142562ebad6ef7cde3129e8ced99af507445cd2fe48fb3abe6384",
       "names": {
         "file": "names-hakuouki.zip",
-        "size": 7906,
-        "sha256": "c5baa1c9aaf7d8f62210c88c3d1784c5a59530c81bb9931a439576ce39e3a6ae"
+        "size": 7974,
+        "sha256": "bd863c79d3152c68362838c32eefee61b7086d8f17925c66e6e442c62ce5f0be"
       }
     },
     {
@@ -28,8 +28,8 @@
       "sha256": "661560d6761eeb8a4c3652cb2f7194bc55510f5640d4288e123e3fa1c5cee3bf",
       "names": {
         "file": "names-koihime-musou.zip",
-        "size": 12719,
-        "sha256": "547cb2e9ccbd951d360c3199b4cd0da26b0c31b8715284738244900b0a1d944f"
+        "size": 14102,
+        "sha256": "e7f5d8957783ed6e0f074c0d9cc00728c8d128a146d356a628815e9feaf21510"
       }
     },
     {
@@ -43,8 +43,8 @@
       "sha256": "392a7c6d7d36789e876e5000c78919e5e7e3cc4ca4c99679221a1b06dc03b165",
       "names": {
         "file": "names-kira-kira.zip",
-        "size": 8337,
-        "sha256": "413200de03ac74f67825b9fa2f87265c5469b8e5e112c3efac4672d86545532d"
+        "size": 8586,
+        "sha256": "db274625bfbe33b24d4f4fd2e4f24de0c0e064709fa8aee7ebc0fa1f217ff612"
       }
     },
     {
@@ -58,8 +58,8 @@
       "sha256": "eb88b037f37275aa3c9848ddc5cf82ffa69ee8f9dd78e2efa44f6f8f9d7aab79",
       "names": {
         "file": "names-little-busters.zip",
-        "size": 9908,
-        "sha256": "f8b814db83eac907357dd2867524424b7f113897e4c8e3c17dc4deba39dd3291"
+        "size": 10394,
+        "sha256": "2086672448206f49517b7ecd29a8741681f2a1a3157514fede06d21a01eda649"
       }
     },
     {
@@ -148,8 +148,8 @@
       "sha256": "cd8f06064544702eb03493390626ce6384c66ef0c6fa7cfe217c86edefdb46af",
       "names": {
         "file": "names-phantom-of-inferno.zip",
-        "size": 5698,
-        "sha256": "5e333f45ab6e886213e5524bfc7052cae31db689585b16fa7a7e27ea3ef5451c"
+        "size": 6079,
+        "sha256": "a86ea867a214590ec43bf96925516d7d127bd3f4c6159a680b612053c0bd9984"
       }
     },
     {
@@ -163,8 +163,8 @@
       "sha256": "24cea4931d1262a9b23dcb0621660958096e3885f5e3e60118d78dfe14136421",
       "names": {
         "file": "names-eve-burst-error-plus.zip",
-        "size": 6890,
-        "sha256": "bf31825f352f3fc15a0a9db2e2d74c08b1c61a36ff470f07e8c27e3560850ab7"
+        "size": 7320,
+        "sha256": "f053b29705d9af604898c42819b6d62b5b6bfbd0309e3129c1eb5023a66791c9"
       }
     },
     {
@@ -178,8 +178,8 @@
       "sha256": "0fde28ded0a8892e04339908fb2c01c0bd1d77defdf737b5d53685f3690dd022",
       "names": {
         "file": "names-ever17.zip",
-        "size": 5981,
-        "sha256": "1841fb6f3eec2d3c7b7f73310c3315f4f982b532b452e7a99d50a7c0e56e1830"
+        "size": 6419,
+        "sha256": "9a6501ba25952f5355428d1b3ed73e7c06f3bf1f0625702ac4dadeb7d2ecf7ca"
       }
     },
     {
@@ -200,8 +200,8 @@
       ],
       "names": {
         "file": "names-shin-megami-tensei-nocturne.zip",
-        "size": 6952,
-        "sha256": "f9cacbfd16e14e80af215c3fdd9f33cf7892dd563dd2d4efa270075bd680cbb6"
+        "size": 7132,
+        "sha256": "562561adfbbe1db306d9c8d9ef98df48dff6da2281ee764f4245afd1655b6c2f"
       }
     },
     {
@@ -215,8 +215,23 @@
       "sha256": "bca1439d5c664b30f8ae507bf2286f014519551573eae653c0418228723c8c75",
       "names": {
         "file": "names-wind.zip",
-        "size": 4893,
-        "sha256": "2cd0ee2c889dd1226c08bdc4f5c09feea57b8bbc401542b07194c578cdb11eed"
+        "size": 5007,
+        "sha256": "eb4f507703134907113de93167d9d512d6110063de90142f4d54a2482d562f69"
+      }
+    },
+    {
+      "id": "SLPM-65491",
+      "title": "機神咆吼デモンベイン (Demonbane)",
+      "reads": "Dialogue, narration, speakers, furigana, and choices",
+      "version": "SLPM-65491",
+      "api": 1,
+      "file": "SLPM-65491.lua",
+      "size": 16488,
+      "sha256": "ea7413e9a01381219d6312b64d00b46b6cbb0edb158420fd2a12114fcca855aa",
+      "names": {
+        "file": "names-demonbane.zip",
+        "size": 9593,
+        "sha256": "cf2c238ba6c081977a35797aeadfceef1c04114e37f4331e47618e45afdabda0"
       }
     },
     {
@@ -245,8 +260,8 @@
       "sha256": "5aadc770788850e7f92019f23a8de1d3b9ac38bffc6cece1d22d0a69e0d878a3",
       "names": {
         "file": "names-remember-11.zip",
-        "size": 4248,
-        "sha256": "76f37e7b84aaf1a6c628a95c253ec6ffa117e3f311f07697e128f16d87291d78"
+        "size": 4276,
+        "sha256": "e53f24e8bae0534ea16508821a25ebb802896c00f56b62ebe20f1ea9c02920de"
       }
     },
     {
@@ -260,8 +275,8 @@
       "sha256": "562078ace1aeab293d5522f921b7e555e84749af959908ff7e220f2f92b9803f",
       "names": {
         "file": "names-dragon-quest-v.zip",
-        "size": 6130,
-        "sha256": "28bc9ad655f87695770e1f8442a5335d2ebad0e759b0f6c5471b0ad85248e587"
+        "size": 6413,
+        "sha256": "7623f6376f011fc06d528a2fa8a9662143002b40d80da599051c2a20a60dc3a5"
       }
     },
     {
@@ -282,8 +297,8 @@
       ],
       "names": {
         "file": "names-digital-devil-saga.zip",
-        "size": 4745,
-        "sha256": "a71c2c956bba0d16c7e57b1a9bca6555cf796236fd4c807019dd75e3804e3af4"
+        "size": 5064,
+        "sha256": "79297b48b6d8af61743d7c519125e12348f359dd4011243a18aec04e4a5440b0"
       }
     },
     {
@@ -304,8 +319,8 @@
       ],
       "names": {
         "file": "names-metal-gear-solid-3.zip",
-        "size": 7413,
-        "sha256": "7f658841a19c94f457fb324644b63d035efc12537c57c8c1ff854c33abf303f1"
+        "size": 7690,
+        "sha256": "2046062239621c280cb681dab31302dddf4739540233864f5a58a6be9fd6f2a4"
       }
     },
     {
@@ -319,8 +334,8 @@
       "sha256": "9515c0f04e5990e8ec4ebfa2760502c08bc68931b48c07fa5f41f1b87b07b44b",
       "names": {
         "file": "names-quartett.zip",
-        "size": 3621,
-        "sha256": "e6a561d02cc3a0b5cc9181c690089f6e8ae2a1f708d333d51399b9fb9295ece4"
+        "size": 5159,
+        "sha256": "449dc53f5691240d783c194a939853e6e89c04239ee79cb86a5ea4683d48781e"
       }
     },
     {
@@ -341,8 +356,8 @@
       ],
       "names": {
         "file": "names-shuffle.zip",
-        "size": 5733,
-        "sha256": "0d7751b0d4c197ba823f4231433aeb4b63be79a838edb3338dd14f6b8bb379ad"
+        "size": 5867,
+        "sha256": "59ff4212d3e7324298181872f2955d7330d7682c805e9b080274716f676d0cf9"
       }
     },
     {
@@ -356,8 +371,8 @@
       "sha256": "6559d48a568816aa783919d37f4f697329988d88a0e3533f62788c7cabb9f490",
       "names": {
         "file": "names-duel-savior-destiny.zip",
-        "size": 4955,
-        "sha256": "17ad4d4a42cca3efd3a35d8605284db28fb239d17f1f42cc5761145570f63601"
+        "size": 6080,
+        "sha256": "cd0587ff39a1f71ecba351dede1d1f20c76e46941cbf2077e06fdad9ac564fac"
       }
     },
     {
@@ -371,8 +386,8 @@
       "sha256": "369bafc431c2e739d7d76411bf78a02558f9e27bac43a130a1a82a86310516f2",
       "names": {
         "file": "names-otome-wa-boku-ni-koishiteru.zip",
-        "size": 6276,
-        "sha256": "5ca5160428e0d508274b44cf73620c1b3d21214afb4cd3846c3d9122bb90da6a"
+        "size": 6375,
+        "sha256": "d3f3aca81b00ed184543f985d42c80cda59641fdf55e447e1597de1a9a1f1855"
       }
     },
     {
@@ -408,8 +423,8 @@
       "sha256": "a9e085d04f9cf5298e7ba8af9b532acdfe5c1c7ef26cf76ff699d09d72e34f5e",
       "names": {
         "file": "names-canvas-2.zip",
-        "size": 4895,
-        "sha256": "5bd125bbcd07d418ec2d5a93472b9ef068c399d9fe1eff2bd533a5f604fdb52e"
+        "size": 4953,
+        "sha256": "3762253eea0c604f18230bea68c08a652c6c17eab7398f09ef46b7455fcd215b"
       }
     },
     {
@@ -423,8 +438,8 @@
       "sha256": "d4de9ad1d71e7c632e297177ff81ffcf0e058a26ad96ef051d75458fe9daa83f",
       "names": {
         "file": "names-i-o.zip",
-        "size": 7673,
-        "sha256": "3faef3738567bee3fdced99ad56374182ccd8e924f2f60846c63ea40b5fd8dd2"
+        "size": 7798,
+        "sha256": "80322d1fec219da2d410dd7bd0af65af7809514656f8ea2b80c74d1534789e2a"
       }
     },
     {
@@ -438,8 +453,8 @@
       "sha256": "e5d79d2bcb18a38b664a5f67710034ae1b4d3794d7dcf002316d70e27d1fb46e",
       "names": {
         "file": "names-clannad.zip",
-        "size": 8048,
-        "sha256": "3b65d6bcc5a18dc353ebb58806192e70c31b8e0fc0a23bd7350eabfc22a860a1"
+        "size": 8229,
+        "sha256": "49bc8b91c8421631f986e68934b77fde5e24c63eb6a0481178278c5e056b2793"
       }
     },
     {
@@ -453,8 +468,8 @@
       "sha256": "365ac81f80e85ba12fd57227ccdabca18abca74febab14bd9576bfbc1b42fdc2",
       "names": {
         "file": "names-soul-link.zip",
-        "size": 3860,
-        "sha256": "f994b010dfd4cc5d08cfefe3b45781acb2086c98692bb00b6f54d719c34c2728"
+        "size": 4363,
+        "sha256": "b61eadca72c8ddc14fbcddfee7c8b0c4478c4c1be5403870fd2a1441f19bff39"
       }
     },
     {
@@ -475,8 +490,8 @@
       ],
       "names": {
         "file": "names-persona-3.zip",
-        "size": 10990,
-        "sha256": "833d7a49c3cae027c086f8ad158f5613bc6c0176439e1cbde11c107758581abf"
+        "size": 12512,
+        "sha256": "920df72a20829ed0dce8f022994293d81ae244b5bebb48c4d3816c995899adcc"
       }
     },
     {
@@ -505,8 +520,8 @@
       "sha256": "356f1ea894fd62f8367e0d3912a6d30e854323881b92eaa2e1068ed932421123",
       "names": {
         "file": "names-ayakashibito.zip",
-        "size": 6876,
-        "sha256": "7f2719dab9026dcbe40f14fbdefd7058beb7366a8950eb051d97ebad2b913677"
+        "size": 7069,
+        "sha256": "ecad017f38fb22d91756e141fb049378b1a6a9615cee34f7ba051e17f709eac5"
       }
     },
     {
@@ -520,8 +535,8 @@
       "sha256": "cef0f816e293e55baba4fe5bb514c19a726cf2d64b7ca2ec2f92e2e67ade2ffe",
       "names": {
         "file": "names-fate-stay-night-realta-nua.zip",
-        "size": 7858,
-        "sha256": "5f3184184a7155c4547740b0d6f2515ed565af3c51412f4d26f8c458da8e345c"
+        "size": 8129,
+        "sha256": "33b06564691979bfd55a908e177e1a19583cb296faf92c866c15b962e29db7f1"
       }
     },
     {
@@ -535,8 +550,8 @@
       "sha256": "5e177677430d72fd8424fe3e9dbbc47dafe4c8dd584659eb07723a2d5834c06f",
       "names": {
         "file": "names-fate-stay-night-realta-nua.zip",
-        "size": 7858,
-        "sha256": "5f3184184a7155c4547740b0d6f2515ed565af3c51412f4d26f8c458da8e345c"
+        "size": 8129,
+        "sha256": "33b06564691979bfd55a908e177e1a19583cb296faf92c866c15b962e29db7f1"
       }
     },
     {
@@ -550,8 +565,8 @@
       "sha256": "61b8fc2704d39494c457fd1cf648663198254d987ff29d6303eb0d6462a74e8c",
       "names": {
         "file": "names-tomoyo-after.zip",
-        "size": 3131,
-        "sha256": "a735a56f903fead24c3f78a4340eb6f5d8ea0332420b8221834bc40bf77416f2"
+        "size": 3275,
+        "sha256": "11e6f81d1cfb652c26cecb423130503aaf29661458e2455cf18f77a232266374"
       }
     },
     {
@@ -565,8 +580,8 @@
       "sha256": "30bed4290ee0e6ca701603743a53828f794c29a81f6f7d27e1bf35ecbee30d41",
       "names": {
         "file": "names-littlewitch-romanesque.zip",
-        "size": 4478,
-        "sha256": "2b6ee0dccbe8ac25ac9de1a5b722c08289d5eb4a1b7a45c21e899b5a6f331bb3"
+        "size": 4814,
+        "sha256": "0ec484521fc7bb1542d385d3d59113e1472049d850a1eedf25b5999287180dd3"
       }
     },
     {
@@ -580,8 +595,8 @@
       "sha256": "35fd2798b77752737b8a520e11df11823e91ad7db8888d950288e2ff0eb90891",
       "names": {
         "file": "names-togainu-no-chi.zip",
-        "size": 3192,
-        "sha256": "dbb3c56c9f86aad6af8e3fc58e78c68f786baf45c96da8469662b35f73af7a8a"
+        "size": 3064,
+        "sha256": "04911937b5a21de71f12de92bd01290854e93397263354ad7b473f50f6c75c86"
       }
     },
     {
@@ -595,8 +610,8 @@
       "sha256": "cd68673232a9e5efe4ad5301daf1f0b7e94fff9e687a3f567bccb574d010d604",
       "names": {
         "file": "names-higurashi-matsuri-kakera-asobi.zip",
-        "size": 12960,
-        "sha256": "672d07afdacbc884965ec55e2934fc2b0a41cce2f1571c6b84d5ea1af0eae533"
+        "size": 14405,
+        "sha256": "362e0f8edc058800afe7b106b4b3b1f37ded86a8e6fd957de8ca5f8a52628c9a"
       }
     },
     {
@@ -647,8 +662,8 @@
       ],
       "names": {
         "file": "names-persona-4.zip",
-        "size": 10668,
-        "sha256": "5109a93e1593c6b155fe17e14d9114022bc2ca51572e7295f6904f6d1b26dc4d"
+        "size": 11344,
+        "sha256": "995a3e711813d8abe17e63abc5e41400d44c5312372bfa20290e73b878788abc"
       }
     },
     {
@@ -669,8 +684,8 @@
       ],
       "names": {
         "file": "names-metal-gear-solid-2.zip",
-        "size": 8143,
-        "sha256": "cbcd09797c02df5f8452e183b2b3fbc1a3fb66c9613d9bc3815ef07f70af9843"
+        "size": 8412,
+        "sha256": "eb911067167b4f9289731d4092e644b68286b13a4f3e1b6dc4d7bb7f12170417"
       }
     },
     {
@@ -706,8 +721,8 @@
       ],
       "names": {
         "file": "names-kanon.zip",
-        "size": 4511,
-        "sha256": "0c9544a2f9d4bd5ca3cba12e669b410242d24a4efd5beae4901dee352079026a"
+        "size": 4506,
+        "sha256": "80bf0813421f086f72660a36eb065c91379b9d469660a2c68bb5600fda0bfc10"
       }
     },
     {
@@ -721,8 +736,8 @@
       "sha256": "cea0d415971de2a993725a6031012052974c73fedb9b8a24a586c75aad377492",
       "names": {
         "file": "names-shadow-hearts.zip",
-        "size": 9615,
-        "sha256": "da5b00801f7ba405c9e88b2046883ddd83effb227023478a52e9f2dcfcc218f9"
+        "size": 10569,
+        "sha256": "670c24f5201cf27d1f30713b36b97f761777bb07e215a0ad2cdfa2bfcb337208"
       }
     },
     {
@@ -743,8 +758,8 @@
       ],
       "names": {
         "file": "names-final-fantasy-x.zip",
-        "size": 8930,
-        "sha256": "13139f581b0f3866b7e0f32ec7e4c37b900924950b542016b9099c48a24887fa"
+        "size": 10627,
+        "sha256": "7aaaa83ebd936e7cb75b2c5ba2879b3d9f7b96de23be398bbc189cf49c873a59"
       }
     },
     {
@@ -780,8 +795,8 @@
       "sha256": "87f151b4abfb77388e3b7c62f887b9a7001e595337804911d2ce332e429d7321",
       "names": {
         "file": "names-never7.zip",
-        "size": 3560,
-        "sha256": "19578aac9666624152a2ca35a33889c73309e8a505114aa45057c41f2fae77b5"
+        "size": 3209,
+        "sha256": "b4c36f7e62640bdcebaa108cccc4b17aaee0e03da631848f761a6170839728a1"
       }
     },
     {
@@ -795,8 +810,8 @@
       "sha256": "aeba74e83cc634590a1bbfdb3eb2421f2ea0d8ae2f27e3b17327b6d25a5ca982",
       "names": {
         "file": "names-toheart.zip",
-        "size": 7671,
-        "sha256": "74ee54161a8855459043f116bebdcc544f63777dc661c4b546a4cb4fedca952d"
+        "size": 7644,
+        "sha256": "111a61d67aacefb1e95fe27a69c32a26a9b2cd27ca3a9e11e7bc473ad883aae9"
       }
     },
     {
@@ -810,8 +825,8 @@
       "sha256": "6d910623b741111a25394eb56a337524b1784267c4786a4bdb1cc1e66463da01",
       "names": {
         "file": "names-toheart-2.zip",
-        "size": 8448,
-        "sha256": "f4193bb7500906d5f8fb396260f14fff849e8747de41a25c5a76c15841b536ed"
+        "size": 8596,
+        "sha256": "ec6b7fef93ba99378dd2bf33e4db5e839e095e2c6fdd1a3eec51e040c87e603c"
       }
     },
     {
@@ -825,8 +840,8 @@
       "sha256": "a90fe1722a396eecb7f44766dd6e4124cd19822c0a79f2dda13e41db1b5183f1",
       "names": {
         "file": "names-eien-no-aselia.zip",
-        "size": 6926,
-        "sha256": "87df6997fa2ed0bf6c64088bfc2c40c1512c3e0209373b28fe54a349a6acb9f0"
+        "size": 8022,
+        "sha256": "9f8a5f0f428cc3e5c66713a78a3555b0e911e46fccd4a3197d25244123982e37"
       }
     },
     {
@@ -840,8 +855,8 @@
       "sha256": "6cadf5252840930091d69aa5ef0c614b4a36f28ec65f299bc9441a2216bb7d98",
       "names": {
         "file": "names-ar-tonelico.zip",
-        "size": 7772,
-        "sha256": "1bc9f016e8ac9cf197f9ea61400f5cc94292a0b6729c44af0fcbe06c26da4b23"
+        "size": 8718,
+        "sha256": "7b230b071cdc6268e858d097379d93e5a748ecc9e024d64184e7af4fc796c4c1"
       }
     },
     {
@@ -855,8 +870,8 @@
       "sha256": "9b01b292e2c24f72ce9e7898538bb3c68ea516d1970280db844d843d0d620add",
       "names": {
         "file": "names-utawarerumono.zip",
-        "size": 7307,
-        "sha256": "d51b4742c1c0452a6d0b994a4df04e04fd77897e375eb13693131a71084ec4de"
+        "size": 8067,
+        "sha256": "a1eb5b9809af309ded1570bd5a8935388ba344f831543f459edb03e8c9221ca5"
       }
     },
     {
@@ -870,8 +885,8 @@
       "sha256": "bd282d3b8e8025a0757d1903f47d219721165354bf9fdb012800a5741927d6cf",
       "names": {
         "file": "names-super-robot-taisen-og.zip",
-        "size": 30662,
-        "sha256": "f0d37a7255761e2337f83e5be4e351a80b9b90204503bd82646593f5629a97a1"
+        "size": 37406,
+        "sha256": "3c8a9fc488eef7a6930fed0cd0a5be2c502dca8ba7c783af4330daf1d8271325"
       }
     },
     {
@@ -885,8 +900,8 @@
       "sha256": "9e5080169e8206b6d5eb45bec0263824f85c259a0a9c2f6a84815f10429909af",
       "names": {
         "file": "names-amagami.zip",
-        "size": 6775,
-        "sha256": "d4f9a267e9d5ed54b5aedfccd60b5445ba961177a0f7d1f4c059f70b566918b3"
+        "size": 7478,
+        "sha256": "ce996c3bcbfc616420d25c3602c1afd92c8cb57d00c34050d50089e7f241904e"
       }
     }
   ]

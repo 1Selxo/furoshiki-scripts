@@ -13,8 +13,8 @@
       "sha256": "db23de366fb88c15e3ab0236395c6aaa5e94929b66fce8753f1fc7a17bc63818",
       "names": {
         "file": "names-mahoutsukai-no-yoru.zip",
-        "size": 4360,
-        "sha256": "064f9ebfce06761c88adfca281488c93717b8ba3b15eafd2b182443750aecb9b"
+        "size": 4484,
+        "sha256": "6c0431b149d9e712f434d19cc3d08e24b895736ff563bb158938c4bc3ba492e0"
       }
     },
     {
@@ -28,8 +28,8 @@
       "sha256": "8cf109aae3b595c1711a5ae3e23f0633b9ada11f59e86908c29d7d10a999465d",
       "names": {
         "file": "names-danganronpa-v3.zip",
-        "size": 28339,
-        "sha256": "482383036160bca5a8327806af1af5f3bed26154bfd0e1af05137e8153f275b4"
+        "size": 28998,
+        "sha256": "3c400267995dd640907dc1b29de4a6bd111141b433bcab9b2e9d2ade9751f103"
       }
     },
     {
@@ -43,8 +43,8 @@
       "sha256": "fdb95f09bdb90e1a02b65171e68aa51c486822ff8aca0b779d4c4fd79314b64d",
       "names": {
         "file": "names-aiyoku-no-eustia.zip",
-        "size": 4921,
-        "sha256": "6dff25e20750fa1483311445ae01a4e536dab483b7791ce0c8a4b5ab24782ee8"
+        "size": 6927,
+        "sha256": "210dc6edba30f1dfc8bb153b0a360808a8f40d7d11e3e6323dad1328f242e7a2"
       }
     },
     {
@@ -58,8 +58,8 @@
       "sha256": "d194e38377f92e4b7211d3c29ec0f1a9813ba2e67fea222810184acf1488ea53",
       "names": {
         "file": "names-apollo-justice-trilogy.zip",
-        "size": 14229,
-        "sha256": "7c02cc220ce8d4f36eb0b9f145c360f8dfffd99c4087e0b8416d126fa1cafec8"
+        "size": 27688,
+        "sha256": "35dd96c1a29ea2f2198451ca3934e4f15b1fac8ba9d0879af609183c3cdf6107"
       }
     },
     {
@@ -73,8 +73,8 @@
       "sha256": "2d5fec9b94a6dcd6abeb6b186e77df67958d7618024ca5f23fff4ae344b214f9",
       "names": {
         "file": "names-dragon-quest-iii-hd-2d.zip",
-        "size": 7321,
-        "sha256": "d3dfec9976358735e09b4d115e1c1954a8a7242949a6012b710e92c41d478a1e"
+        "size": 7990,
+        "sha256": "4f6a8fe28b80c769874a84e1a10642046fb070564032550b57d956401ec0286b"
       }
     },
     {
@@ -88,8 +88,8 @@
       "sha256": "3b25634bcd74f936905e68cdca246c4479bec296acfe40ecff5a31deca8fa6ac",
       "names": {
         "file": "names-star-ocean-2r.zip",
-        "size": 8799,
-        "sha256": "a0ff0c7f7bec6600c222eb2a3ddf0aff582e9ae9919b57ddb3cb89adb77ff769"
+        "size": 9672,
+        "sha256": "d2f3837dee6ff53a7198fa47863ddda5f13d69b42f927a981fdbd005f56e2490"
       }
     },
     {
@@ -103,8 +103,23 @@
       "sha256": "4ffe901c76f653e3efbb7005471dafe92f293d38034e2994c28fade350f3e4c6",
       "names": {
         "file": "names-tokyo-xanadu.zip",
-        "size": 8618,
-        "sha256": "795498c7060f8ea71d77143dcb2917370d5ac595dc3ee0cd1a52da5746384d06"
+        "size": 9521,
+        "sha256": "b25321ff734260f1e7b4f92badc9141ec3ccd13aec16da2271894004706dce01"
+      }
+    },
+    {
+      "id": "0100BB900B5B4000",
+      "title": "Dies irae ～Amantes amentes～",
+      "reads": "Dialogue, narration, speakers, furigana, and choices",
+      "version": "Version 1.0.0 (the base game)",
+      "api": 1,
+      "file": "0100BB900B5B4000.lua",
+      "size": 17657,
+      "sha256": "c90afb41e065ef3026a8874e88509ea97a6c0fe6e38322c6656bd1a55065f9cb",
+      "names": {
+        "file": "names-dies-irae.zip",
+        "size": 12104,
+        "sha256": "178d46b7f3ffb125e896c4a3aaa78a29ad93499425bc3f382b521b4ca1211da9"
       }
     },
     {
@@ -118,8 +133,8 @@
       "sha256": "7ef584bb7608df1c280b8bac341fafe5faf43fca12636bedbdb69415ce3cd4f9",
       "names": {
         "file": "names-super-mario-rpg.zip",
-        "size": 5494,
-        "sha256": "9ef007ea8b8396c7f074c781a637ae69a7cbd761b10ae84b9c1f48cf5a44b442"
+        "size": 6594,
+        "sha256": "bc244dab28d3ca942977c6234882b412516b4266c1de4b5576cba1267fc75550"
       }
     },
     {
@@ -133,8 +148,8 @@
       "sha256": "6f8573867f1895c29e86056c68cd924cd64a11da5bb66e721a67be83e6933329",
       "names": {
         "file": "names-the-house-in-fata-morgana.zip",
-        "size": 3506,
-        "sha256": "df879d9dba0964b61ea759b862a4574274e3de909b9c679dc5beb54ce5f9e697"
+        "size": 5355,
+        "sha256": "3f042994373d8772c239371c87e0ea2ab638662e394531d49d97d937daa6c6fd"
       }
     },
     {
@@ -148,8 +163,8 @@
       "sha256": "af2ee70d3945b86af3d250a34b21f6ea977272548f79725fcac4ce135a1cb84b",
       "names": {
         "file": "names-phoenix-wright-ace-attorney-trilogy.zip",
-        "size": 22353,
-        "sha256": "550e46bb7e52ac89105e9d1793733f80fac22e3d81be61630aea22ba2f98e437"
+        "size": 22633,
+        "sha256": "bd2217e97e67a8ae8ad2620199fa84d60406e671e0fb4bac3464062ef4e3ba24"
       }
     },
     {
@@ -163,8 +178,8 @@
       "sha256": "fb8b38442a9ba58213e0de83a7d9338ef5795effe18d68fc3c1ad68dd6f769bd",
       "names": {
         "file": "names-mahou-shoujo-no-majo-saiban.zip",
-        "size": 5620,
-        "sha256": "3c38b1598a141a9b92950a8420dc465d3d8405c9bd39db6bd7a0fda1c97bef96"
+        "size": 5595,
+        "sha256": "33cfc3d15536e4656222819470c923771ee5f72dda5e6acd3675b65545d4dfbb"
       }
     },
     {
@@ -178,8 +193,8 @@
       "sha256": "be6bff06b16b7af48db5e2f761a74b2c6ab4e32b988b670616d1271ede90ecef",
       "names": {
         "file": "names-great-ace-attorney-chronicles.zip",
-        "size": 15974,
-        "sha256": "ce5f7a349065ecbb2b6e211563b4a5011c023da2e6d7b388d624d9fbaf61202e"
+        "size": 22097,
+        "sha256": "93a76cac245da0d31af40f7d5ecc670af050a1092cb3242200d4f8430d3f7dc1"
       }
     },
     {
@@ -215,8 +230,8 @@
       ],
       "names": {
         "file": "names-steins-gate.zip",
-        "size": 8929,
-        "sha256": "fd0c83a33ac6dfe1c6b2a23e10fbaf18369aae475387951dc7f5cb10123e2f9d"
+        "size": 9780,
+        "sha256": "fd0a6fe8ead160140bfd06809f2d88d08ee4e4e5ff19932af480fca6411cb54c"
       }
     },
     {
@@ -230,8 +245,8 @@
       "sha256": "47e735cdf6e4753e6f75b186e5b70869391a8b149954c982a2a9248ca6b5b070",
       "names": {
         "file": "names-xenoblade-chronicles-2.zip",
-        "size": 7866,
-        "sha256": "65b10c89b692c53673f4785e7bfc9c56874b212c692c19481647317b1f7cd530"
+        "size": 8925,
+        "sha256": "24c9f029c5f976d7a76cd584f9a4e8cfb247853ddfff78ccfe842b93349dd023"
       }
     },
     {
@@ -245,8 +260,8 @@
       "sha256": "aef600d2c8d0ac2c03257171ce6ce1be90eb6312a526468908912d187dc5ffa8",
       "names": {
         "file": "names-muv-luv.zip",
-        "size": 12698,
-        "sha256": "0d68e386674ba4679ab252e0819b429eebef2536fbca9c7bc825b6add6723334"
+        "size": 13204,
+        "sha256": "f44a7b12dbfff6d8ab13594c7bf2ac7f24ae6b55a760db512bc0bfd874290639"
       }
     }
   ]

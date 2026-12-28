@@ -1,6 +1,6 @@
 # PlayStation 2
 
-53 games. Made by tools/build-lists.py from the scripts' header lines.
+54 games. Made by tools/build-lists.py from the scripts' header lines.
 
 | Folder | Title | ID | What is read |
 | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | [clannad](clannad/) | CLANNAD | [SLPM-66302](clannad/SLPM-66302.lua) | Dialogue, narration, speakers, and choices (supports route tracking) |
 | [clock-zero](clock-zero/) | CLOCK ZERO 〜終焉の一秒〜 (Clock Zero: Shuuen no Ichibyou) | [SLPM-55281](clock-zero/SLPM-55281.lua) | Dialogue, narration, speakers, and choices |
 | [cross-channel](cross-channel/) | CROSS†CHANNEL ～To all people～ (Cross Channel - To All People) | [SLPM-65547](cross-channel/SLPM-65547.lua) | Dialogue, narration, speakers, and choices |
+| [demonbane](demonbane/) | 機神咆吼デモンベイン (Demonbane) | [SLPM-65491](demonbane/SLPM-65491.lua) | Dialogue, narration, speakers, furigana, and choices |
 | [digital-devil-saga](digital-devil-saga/) | DIGITAL DEVIL SAGA アバタール・チューナー | [SLPM-65597](digital-devil-saga/SLPM-65597.lua) | Dialogue and narration |
 | [dragon-quest-v](dragon-quest-v/) | ドラゴンクエストV 天空の花嫁 | [SLPM-65555](dragon-quest-v/SLPM-65555.lua) | Dialogue and narration |
 | [duel-savior-destiny](duel-savior-destiny/) | デュエルセイヴァー デスティニー (Duel Savior Destiny) | [SLPM-66139](duel-savior-destiny/SLPM-66139.lua) | Dialogue, narration, speakers and choices |

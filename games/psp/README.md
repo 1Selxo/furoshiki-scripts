@@ -1,11 +1,13 @@
 # PSP
 
-12 games. Made by tools/build-lists.py from the scripts' header lines.
+14 games. Made by tools/build-lists.py from the scripts' header lines.
 
 | Folder | Title | ID | What is read |
 | --- | --- | --- | --- |
 | [428-shibuya](428-shibuya/) | 428 ～封鎖された渋谷で～ (428: Shibuya Scramble) | [ULJS00219](428-shibuya/ULJS00219.lua) | Story text, furigana, TIPS, and choices |
 | [chaos-head-love-chu-chu](chaos-head-love-chu-chu/) | CHAOS;HEAD らぶChu☆Chu! (Chaos;Head Love Chu Chu!) | [ULJM05821](chaos-head-love-chu-chu/ULJM05821.lua) | Dialogue, narration, and furigana |
+| [corpse-party](corpse-party/) | コープスパーティー ブラッドカバー リピーティッドフィアー (Corpse Party: Blood Covered Repeated Fear) | [ULJM05704](corpse-party/ULJM05704.lua) | Dialogue, narration, speakers, and choices |
+| [corpse-party-book-of-shadows](corpse-party-book-of-shadows/) | コープスパーティー Book of Shadows (Corpse Party: Book of Shadows) | [ULJM05909](corpse-party-book-of-shadows/ULJM05909.lua) | Dialogue, narration, speakers, and choices |
 | [da-capo](da-capo/) | D.C.I&II P.S.P. ～ダ・カーポI&II～ プラスシチュエーション ポータブル, disc 1: D.C.P.S. | [ULJM05718](da-capo/ULJM05718.lua) | Dialogue, speakers, furigana, and choices |
 | [da-capo-ii](da-capo-ii/) | D.C.I&II P.S.P. ～ダ・カーポI&II～ プラスシチュエーション ポータブル, disc 2: D.C.II P.S. | [ULJM05719](da-capo-ii/ULJM05719.lua) | Dialogue, speakers, furigana, and choices |
 | [danganronpa](danganronpa/) | ダンガンロンパ 希望の学園と絶望の高校生 (Danganronpa) | [NPJH50372](danganronpa/NPJH50372.lua) | Story dialogue, investigation talk, tutorial, and speakers |
