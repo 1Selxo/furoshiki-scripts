@@ -15,6 +15,7 @@ List the files on the disc or in the installed game first. They tell you more th
 | `BG.AFS`, `CHR.AFS`, `EV.AFS`, `MAC.AFS` | Regista (other developers also use AFS archives) |
 | `global-metadata.dat` | Unity |
 | `SCRIPT.LPK` and other `*.LPK` (PC) | Lucifen |
+| `nscript.dat`, `0.txt` or `00.txt`, often with `arc.nsa` (PC) | NScripter |
 
 ## KID / 5pb. / MAGES. (Infinity, Science Adventure, Navel Vita ports)
 
@@ -105,6 +106,12 @@ List the files on the disc or in the installed game first. They tell you more th
 - **Reference scripts:** `engines/lucifen/lucifen/engine-lucifen.lua`, which reads the games, and `games/lucifen/oretachi-ni-tsubasa-wa-nai/ORE_TUBA.lua`, which only gives a game its title and asks for the engine script.
 - **Typical encoding:** UTF-8, as the core gives it.
 - **What to look for:** Played in Furoshiki's Lucifen core, which has no processor to hook. The core shows a block of memory with each line, its speaker, its choices and every character's place, so a new game should need only a title script with `-- reader: uses lucifen`. Only Oretachi ni Tsubasa wa Nai has been tried.
+
+## NScripter (PC)
+
+- **Reference scripts:** `engines/nscripter/nscripter/engine-nscripter.lua`, which reads the games, and `games/nscripter/tsukihime/NS_DD3BC5CF.lua`, which only gives a game its title and asks for the engine script.
+- **Typical encoding:** UTF-8, as the core gives it.
+- **What to look for:** Played in Furoshiki's NScripter core, which has no processor to hook. The core shows a block of memory with the page's text, every character's place, the choices and the backlog, so a new game should need only a title script with `-- reader: uses nscripter`. A page fills the screen and is read in pieces, one for each click.
 
 ## Scripts with no shared engine
 
