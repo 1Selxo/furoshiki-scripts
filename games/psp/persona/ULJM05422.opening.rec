@@ -1,0 +1,107 @@
+furoshiki-recording 1
+game ULJM05422
+script ULJM05422.lua
+cpu 4 0 ffffffff
+module 8804000 4f0800 36F8B4A7 main
+load 9983
+f 9983
+r 8b786d0 4 08000000
+r 8b78814 4 99ff00ff
+r 8b7870e 64 d90ff20971012a01550142013e01eb0cf209b70bac0d+42
+r 8b7874e 64 2800ba01cc019d01aa01ad1029003f01200109+45
+r 8b7878e 64 +64
+t {"channel":"dialogue","speaker":"帽子をかぶった男子生徒","text":"“ペルソナ様”だぁ？","id":"a70135b0b97297c2","window":"message"}
+l 3111a611727d5cd6 10 message
+f 10075
+r 8b786d0 4 +4
+f 10077
+c message
+f 10114
+r 8b786d0 4 08000000
+r 8b7874e 64 3c01720149017201460102002310c9104d012a0a6b0f2b01aa0827016901620102+31
+r 8b7878e 64 2b084b1136014c012601420145011c004d0103+45
+t {"channel":"dialogue","speaker":"帽子をかぶった男子生徒","text":"そんなんで、未来の自分が見えりゃ、苦労しねぇってーの。","id":"1aeff6bd89ebeaaf","window":"message"}
+l 3305d681b069672d 27 message
+f 10402
+r 8b786d0 4 +4
+f 10404
+c message
+f 10434
+r 8b786d0 4 08000000
+r 8b7874e 64 240b9a0b6701280103+55
+r 8b7878e 64 8a01be0188010200eb0de80c2a0123017201370162014c011c002a0109+35
+t {"channel":"dialogue","speaker":"帽子をかぶった男子生徒","text":"上杉よぉ。オマエ、頭暖かいんじゃねーか？","id":"39bb2808c6d83f10","window":"message"}
+l 92f392bbac79286e 20 message
+f 10471
+r 8b786d0 4 +4
+f 10473
+c message
+f 10518
+r 8b786d0 4 08000000
+r 8b78814 4 00ffffff
+r 8b7870e 64 4500ef05b5100100b40beb0c2a00230149014f0101005d01340129012b+35
+r 8b7874e 64 01004b0d0d0b0600be011c008f0103+49
+r 8b7878e 64 01008401aa01b0018f01cb011c00ab01d40190014d01a901ca01680cf209030001003d0d2f0b5f0803+23
+t {"channel":"dialogue","speaker":"","text":"＞稲葉　正男（いなば　まさお）通称・マーク。イナバクリーニングのドラ息子。　直情型。","id":"69fca44472f99ab5","window":"message"}
+l d6807df721bcdb02 42 message
+f 10540
+r 8b786d0 4 +4
+f 10542
+c message
+f 10700
+r 8b786d0 4 08000000
+r 8b78814 4 99ff00ff
+r 8b7870e 64 bb1084074901eb0cf209b70bac0d+50
+r 8b7874e 64 5701420157011c0003+55
+r 8b7878e 64 b0018b014a0136013e0161017201370162014901230172013f014901020032016b012b010a+27
+t {"channel":"dialogue","speaker":"陽気な男子生徒","text":"へっへー。バカにしたもんじゃないんだな、これが！","id":"8b813cdc23f1c7a4","window":"message"}
+l b7f449d20191529a 24 message
+f 10752
+r 8b786d0 4 +4
+f 10754
+c message
+f 10791
+r 8b786d0 4 08000000
+r 8b7874e 64 2310c9102b01250172014b01720145014d014e010200bf082301a0062d013f0130014801+28
+r 8b7878e 64 610125010200350d2e0bbc081c0bb001cb01b001cb0167010a+39
+t {"channel":"dialogue","speaker":"陽気な男子生徒","text":"未来がうんぬんてのは、言い過ぎだけどもう、超常現象バリバリよ！","id":"02c7fd72146ccb6b","window":"message"}
+l 245962bafd927a3e 31 message
+f 10844
+r 8b786d0 4 +4
+f 10846
+c message
+f 10865
+r 8b786d0 4 08000000
+r 8b7874e 64 b20d30013e0142014501230123013b010200be011c008f0103+39
+r 8b7878e 64 +64
+t {"channel":"dialogue","speaker":"陽気な男子生徒","text":"賭けたっていいぜ、マーク。","id":"815e4a8797c842d4","window":"message"}
+l 9a133087f431ce87 13 message
+f 10890
+r 8b786d0 4 +4
+f 10892
+c message
+f 10918
+r 8b786d0 4 08000000
+r 8b78814 4 00ffffff
+r 8b7870e 64 4500240b9a0b0100880a070f2a002501270138012d01010051014601510132012b+31
+r 8b7874e 64 01004b0d0d0b0600b601ca018601d40103+47
+r 8b7878e 64 01005b10e81040013e012b0169016f064d012901330df209530a03+37
+t {"channel":"dialogue","speaker":"","text":"＞上杉　秀彦（うえすぎ　ひでひこ）通称・ブラウン。目立ちたがり屋のお調子者。","id":"397d1d3df67fa308","window":"message"}
+l c18deef908a495fe 38 message
+f 10953
+r 8b786d0 4 +4
+f 10955
+c message
+f 10985
+r 8b786d0 4 08000000
+r 8b78814 4 99ff00ff
+r 8b7870e 64 be011c008f01+58
+r 8b7874e 64 29011c0036010200b20d30016a012a0109+47
+r 8b7878e 64 +64
+t {"channel":"dialogue","speaker":"マーク","text":"おーし、賭けるか？","id":"cfb830f8fd486780","window":"message"}
+l d9f07584547ccaa2 9 message
+f 11014
+r 8b786d0 4 +4
+f 11016
+c message
+end 11025
