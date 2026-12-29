@@ -22,6 +22,10 @@ spec.loader.exec_module(index)
 NOTE = ("This folder is made from games/ by tools/build-lists.py (CI runs it after every merge): "
         "Furoshiki installs from here. Edit the scripts in games/, never here.\n")
 
+# Consoles that Furoshiki 0.8.2 for Android asks for and that have no scripts here: an empty list, as a
+# missing one is shown to the user as an error.
+EMPTY = ("pc98", "saturn")
+
 
 def wanted():
     """{scripts/<console>/<name>: bytes} that games/ makes, and the problems found."""
@@ -49,6 +53,8 @@ def wanted():
         for name, data in files.items():
             out[folder + name] = data
         out[folder + "index.json"] = index.text(made).encode("utf-8")
+    for console in EMPTY:
+        out.setdefault(f"scripts/{console}/index.json", index.text(index.make({}, console)[0]).encode("utf-8"))
     out["scripts/README.md"] = NOTE.encode("utf-8")
     out.update(catalogues())
     return out, problems
