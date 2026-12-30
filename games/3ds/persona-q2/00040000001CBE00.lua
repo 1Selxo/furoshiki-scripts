@@ -49,12 +49,21 @@ local shown, answers = {}, nil
 reader.on_state_loaded(function() shown, answers = {}, nil end)
 
 -- The answers use a second row list. State 0x24 waits for a selection,
--- with the previous message dimmed underneath.
-local function choice(w)
-    local rows = w and mem.u32(w + 0x48)
-    if answers and answers ~= rows then
+-- with the previous message dimmed underneath. While the window is hidden or
+-- the backlog is open the answers are kept, so that they are not read twice.
+local function hide_answers()
+    if answers and answers.visible then
         reader.layout("answers", nil)
         reader.cursor(nil)
+        answers.visible = false
+    end
+end
+
+local function choice(w, covered)
+    if covered then return hide_answers() end
+    local rows = w and mem.u32(w + 0x48)
+    if answers and answers.rows ~= rows then
+        hide_answers()
         answers = nil
     end
     if not valid(rows) then return end
@@ -62,8 +71,11 @@ local function choice(w)
         local line, glyphs = read_rows(rows, true)
         if not line then return end
         reader.emit{channel = "choice", window = "answers", text = line}
-        reader.layout("answers", {screen = "top", space = {400, 240}, glyphs = glyphs})
-        answers = rows
+        answers = {rows = rows, glyphs = glyphs, visible = false}
+    end
+    if not answers.visible then
+        reader.layout("answers", {screen = "top", space = {400, 240}, glyphs = answers.glyphs})
+        answers.visible = true
     end
     reader.cursor(mem.u16(w + 0x54))
 end
@@ -74,7 +86,7 @@ reader.on_frame(function()
     local selecting
     for slot = 0, 1 do
         local w = mem.u32(FIRST_SLOT + slot * 32)
-        if valid(w) and mem.u8(w) == 0x24 and not covered then selecting = w end
+        if valid(w) and mem.u8(w) == 0x24 then selecting = w end
         local page, key
         if valid(w) and mem.u8(w) == 4 then
             page = mem.u16(w + 0x2c)
@@ -103,5 +115,5 @@ reader.on_frame(function()
             } or nil)
         end
     end
-    choice(selecting)
+    choice(selecting, covered)
 end)
