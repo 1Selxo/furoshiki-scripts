@@ -1,8 +1,8 @@
 -- reader: title ペルソナ５ ザ・ロイヤル (Persona 5 Royal)
 -- reader: version Japanese Switch 1.0.0
--- reader: reads Message text (untested in-game)
--- reader: no layout The message hook receives encoded text before rendering.
--- Hook and character map adapted from 0xDC00/scripts, Persona 5 Royal by
+-- reader: reads Dialogue, speakers and party chatter; choices (not yet tested in the game)
+-- reader: no hooks
+-- Character map adapted from 0xDC00/scripts, Persona 5 Royal by
 -- Koukdw & [DC] and libPCAtlus.js. https://github.com/0xDC00/scripts
 --[[
 MIT License
@@ -31,7 +31,6 @@ SOFTWARE.
 if reader.build_id ~= "0C7233FFBED4013B1E8193B79899907AE7387D62" then
     error("Expected the Japanese base game")
 end
--- Glyph IDs start at zero. The first 32 slots are reserved for controls.
 local charset = table.concat({
     [==[................................ !"#$%&′()*+,-./0123456789:;<=>?]==],
     [==[@ABCDEFGHIJKLMNOPQRSTUVWXYZ[＼]^_`abcdefghijklmnopqrstuvwxyz{|}~ぁ]==],
@@ -97,33 +96,165 @@ local charset = table.concat({
 local glyphs = {}
 for _, code in utf8.codes(charset) do glyphs[#glyphs + 1] = utf8.char(code) end
 
-local function decode(p)
-    local result = {}
-    local limit = p + 4096
-    while p < limit do
-        local c = mem.u8(p)
-        if not c then return end
-        if c == 0 or (c == 0xf1 and mem.u8(p + 1) == 0x21) then
-            return table.concat(result)
-        elseif c > 0xf0 then
-            -- The low nibble gives the command length in words.
-            p = p + 2 * (c - 0xf0)
-        elseif c >= 0x80 then
-            local low = mem.u8(p + 1)
-            if not low or c == 0xf0 then return end
-            result[#result + 1] = glyphs[128 * (c - 0x80) + low - 0x60 + 1] or "�"
-            p = p + 2
-        else
-            if c == 10 then result[#result + 1] = " " end
-            if c >= 32 then result[#result + 1] = glyphs[c + 1] end
-            p = p + 1
+
+-- The game keeps its message windows in a list that starts at LIST:
+--   node    +0x08 next node, +0x10 number, +0x18 window
+--   window  +0x00 state, +0x08 message file, +0x20 name's line, +0x30 message (0: none),
+--           +0x38 last text line, +0x4a page, +0x68 choice's message, +0x70 last answer's line
+--   line    +0x04 left edge * 16, +0x08 top edge * 8, +0x0c width, +0x28 first letter,
+--           +0x30 last letter, +0x38 previous line or answer, all on a 1920x1080 screen
+--   letter  +0x00 code, +0x0c width, +0x18 colour (low byte: opacity), +0x40 next letter
+-- The state's low byte is 3 while a page is typed out and 4 once the game waits on it. Party
+-- chatter reaches 4 only as it leaves, so a page also counts as shown when its last letter does.
+-- A message holds its page count at +0x18 and its speaker's number at +0x1a, -1 for none.
+local LIST=reader.base+0x231A7C8
+-- Bit 0: the 3D scene is drawn. The log and the menus turn it off when they cover the screen.
+local SCENE=reader.base+0x1DFF7E4
+local TYPING,SHOWN=3,4
+local HEIGHT=44
+
+local function s16(a) local v=mem.u16(a) return v and (v>=0x8000 and v-0x10000 or v) end
+
+local function character(code)
+    if code<0x100 then return code>=0x20 and code<0x7f and string.char(code) or nil end
+    return glyphs[128*((code>>8)-0x80)+(code&0xff)-0x60+1]
+end
+
+-- The letters drawn in one line and their cells.
+local function read_line(line,out,cells)
+    local x,y,width=mem.s32(line+4),mem.s32(line+8),mem.s32(line+12)
+    if not x or not y or not width then return end
+    x,y=x/16,y/8
+    local letters,total={},0
+    local letter=mem.u64(line+0x28)
+    while letter and letter~=0 and #letters<128 do
+        local data=mem.read(letter,0x48)
+        if not data or #data<0x48 then return end
+        local code,advance=string.unpack("<I2",data),string.unpack("<i4",data,13)
+        letters[#letters+1]={code,advance}
+        total=total+advance
+        letter=string.unpack("<I8",data,0x41)
+    end
+    local scale=total>0 and width/total or 1
+    for _,l in ipairs(letters) do
+        local w=l[2]*scale
+        local c=character(l[1])
+        if c then
+            out[#out+1]=c
+            cells[#cells+1]={x,y,w,HEIGHT}
         end
+        x=x+w
     end
 end
 
-reader.hook(reader.base + 0xEC0C90, function(cpu)
-    local kind = cpu.x2 & 0xffff
-    if kind == 3 or kind == 4 or cpu.x1 == 0 then return end
-    local message = decode(cpu.x1)
-    if message and message ~= "" then reader.emit{text = message} end
+-- The lines chained to this one, the last one drawn, from the top down.
+local function lines(line)
+    local list,top={},{}
+    while line and line~=0 and #list<16 and not top[line] do
+        list[#list+1]=line
+        top[line]=mem.s32(line+8) or 0
+        line=mem.u64(line+0x38)
+    end
+    table.sort(list,function(a,b) return top[a]<top[b] end)
+    return list
+end
+
+local function read_lines(list)
+    local out,cells={},{}
+    for i,line in ipairs(list) do
+        if i>1 then out[#out+1]="\n" cells[#cells+1]=false end
+        read_line(line,out,cells)
+    end
+    return table.concat(out),cells
+end
+
+local function same_cells(a,b)
+    if not a or #a~=#b then return false end
+    for i,c in ipairs(b) do
+        local d=a[i]
+        if (c and true)~=(d and true) then return false end
+        if c and (math.abs(c[1]-d[1])>=1 or math.abs(c[2]-d[2])>=1) then return false end
+    end
+    return true
+end
+
+local scene=true
+
+local function place(name,seen,cells)
+    -- The scene went away under a window that was already open: the log is over it.
+    if seen.scene and not scene then
+        if seen.cells then reader.layout(name,nil) end
+        seen.cells=nil
+        return
+    end
+    if same_cells(seen.cells,cells) then return end
+    seen.cells=cells
+    reader.layout(name,{space={1920,1080},glyphs=cells})
+end
+
+-- What is on screen now, by window: messages and choices apart.
+local shown={}
+local function show(key,id,text,cells,event)
+    local seen=shown[key]
+    if not seen or seen.id~=id then
+        seen={id=id,scene=scene}
+        shown[key]=seen
+        event.text,event.window=text,key
+        reader.emit(event)
+    end
+    seen.alive=true
+    place(key,seen,cells)
+end
+
+local function is_shown(window,state)
+    if state&0xff~=TYPING then return state&0xff==SHOWN end
+    local line=mem.u64(window+0x38)
+    local letter=line and line~=0 and mem.u64(line+0x30) or 0
+    return letter and letter~=0 and (mem.u32(letter+0x18) or 0)&0xff==0xff
+end
+
+local function read_message(number,window,state)
+    local message=mem.u64(window+0x30)
+    if not message or message==0 or not is_shown(window,state) then return end
+    local page,pages=mem.u16(window+0x4a),mem.u16(message+0x18)
+    if not page or not pages or page>=pages then return end
+    local text,cells=read_lines(lines(mem.u64(window+0x38)))
+    if not text:find("%S") then return end
+    local speaker=""
+    if s16(message+0x1a)>=0 then
+        speaker=read_lines(lines(mem.u64(window+0x20)))
+    end
+    show("message"..number,message..":"..page,text,cells,{speaker=speaker})
+end
+
+local function read_choice(number,window,state)
+    local last=mem.u64(window+0x70)
+    if state&0x7000==0 or not last or last==0 then return end
+    local answers,cells=read_lines(lines(last))
+    if not answers:find("%S") then return end
+    show("choice"..number,last..":"..(mem.u32(window+0x68) or 0),answers,cells,{channel="choice"})
+end
+
+reader.on_frame(function()
+    scene=(mem.u8(SCENE) or 1)&1==1
+    for _,seen in pairs(shown) do seen.alive=false end
+    local node,count=mem.u64(LIST),0
+    while node and node~=0 and count<256 do
+        count=count+1
+        local data=mem.read(node,0x20)
+        if not data or #data<0x20 then break end
+        local number,window=string.unpack("<I4",data,0x11),string.unpack("<I8",data,0x19)
+        local state=window~=0 and mem.u32(window) or 0
+        if state~=0 then
+            read_message(number,window,state)
+            read_choice(number,window,state)
+        end
+        node=string.unpack("<I8",data,9)
+    end
+    for key,seen in pairs(shown) do
+        if not seen.alive then
+            shown[key]=nil
+            if seen.cells then reader.layout(key,nil) end
+        end
+    end
 end)
