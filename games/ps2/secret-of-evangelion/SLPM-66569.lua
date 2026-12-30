@@ -14,7 +14,7 @@ local function clear()
 end
 reader.on_state_loaded(function() shown, last = nil, nil end)
 reader.on_frame(function()
-    if mem.u32(message-20) ~= 1 or mem.u32(message-12) ~= 2 then return clear() end
+    if mem.u32(message-20) ~= 1 or mem.u32(message-12) ~= 2 then last = nil return clear() end
     if mem.u32(0x845144) ~= 1 then return clear() end -- Square hides the portrait panel
     local len = (mem.u32(message-4) or 0) - message
     if len < 2 or len > 160 then return clear() end
