@@ -18,7 +18,9 @@ reader.on_frame(function()
     local entry=0x08d0873c+224*i
     local raw=mem.read(entry,224)
     if not raw then return hide() end
-    if visible and last==raw then return end
+    -- A message can repeat the words of the one before it.
+    local key=i..raw
+    if visible and last==key then return end
     local function field(p,size)
         return text.sjis(raw:sub(p,p+size-1):match("^[^%z]*"))
     end
@@ -35,9 +37,9 @@ reader.on_frame(function()
         line=line..textrow
     end
     if line=="" then return hide() end
-    if raw~=last then
+    if key~=last then
         reader.emit{window="event",text=line,speaker=name}
-        last=raw
+        last=key
     end
     reader.layout("event",{space={480,272},glyphs=cells})
     visible=true
