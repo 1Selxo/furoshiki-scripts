@@ -28,7 +28,9 @@ reader.on_frame(function()
     if not p or p<0x100000 or p>=0x1fffe00 or not n or n<1 or n>96 then return hide() end
     local raw=mem.read(p,(n+1)*4)
     if not raw or string.unpack("<I4",raw,n*4+1)~=0xffff then return hide() end
-    if shown and last==raw then return end
+    -- A message can repeat the words of the one before it.
+    local key=p..raw
+    if shown and last==key then return end
     local line,cells,x,y="",{},178,298
     for j=0,n-1 do
         local code=string.unpack("<I4",raw,4*j+1)
@@ -43,9 +45,9 @@ reader.on_frame(function()
         end
     end
     if line=="" then return hide() end
-    if last~=raw then
+    if last~=key then
         reader.emit{window="story",text=line}
-        last=raw
+        last=key
     end
     reader.layout("story",{space={640,448},glyphs=cells})
     shown=true
