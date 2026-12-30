@@ -7,7 +7,7 @@
 -- entry holds a big-endian SJIS code as an integer, bounds and a ruby flag.
 if reader.build_id ~= "BFD27510" then error("Expected ULJM06107 BFD27510") end
 local function address(a) return a and a>=0x08800000 and a<0x09ff0000 end
-local page, upto
+local page, upto, length
 local windows = {}
 local function clear(reset)
     for _,v in ipairs(windows) do
@@ -25,9 +25,10 @@ reader.on_frame(function()
     if not address(p) then return clear() end
     local base,n,total=mem.u32(p+0x54),mem.u32(p+0x78),mem.u32(p+0x58)
     if not address(base) or not n or n==0 or n>total or total>512 then return clear() end
-    if page ~= base or n < upto then
+    -- A new page can be given the memory of the last one, so compare the length too.
+    if page ~= base or length ~= total or n < upto then
         clear(true)
-        page,upto = base,0
+        page,upto,length = base,0,total
     end
     for _,v in ipairs(windows) do
         if not v.visible then reader.layout(v.id,v.layout) end
