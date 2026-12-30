@@ -63,3 +63,9 @@ PlayStation and PS2 folders have 25 examples.
   Artemis) keeps its text in the engine's own strings, often UTF-16.
 
 The scripts in each folder are worked examples of these.
+
+On Linux with the Azahar core, the control channel can return an empty list from
+`mem-regions` while `mem-read` and Lua reads of mapped 3DS addresses still work.
+Use `mem-read` in chunks of at most 1 MiB and check the returned byte count.
+
+For 3DS upper-screen layouts, give `space={400,240}` explicitly. With the default dimensions, the replay tool can report a layout hash change despite matching text and rectangles.

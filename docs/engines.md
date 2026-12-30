@@ -118,3 +118,12 @@ List the files on the disc or in the installed game first. They tell you more th
 No other script here is known to share an engine with these games. Another title from the same developer might, so check the script first, but expect to search memory from scratch: `amagami`, `aoi-shiro`, `ar-tonelico`, `canvas`, `canvas-2`, `cartagra`, `duel-savior-destiny`, `ef`, `eien-no-aselia`, `eve-burst-error-plus`, `kimi-ga-nozomu-eien`, `kira-kira`, `koihime-musou`, `littlewitch-romanesque`, `otome-wa-boku-ni-koishiteru`, `phantom-of-inferno`, `quartett`, `school-days`, `shadow-hearts`, `shuffle`, `silent-hill-2`, `soul-link`, `super-robot-taisen-og`, `toheart`, `toheart-2`, `utawarerumono`, and `wind` in `games/ps2/`, plus `white-album-2` in `games/vita/`.
 
 A few pairs are worth comparing. Metal Gear Solid 2 and 3 (`metal-gear-solid-2`, `metal-gear-solid-3`) work almost identically, each using a `.charset`. Kira Kira renders text the same way as Kimi ga Nozomu Eien at different addresses. The two Littlewitch games, Quartett! and Littlewitch Romanesque, share nothing.
+
+## Additional adventure games
+
+- **Dies irae** (PSP, ULJM06107) has a glyph array with integer Shift-JIS codes, rectangles and a separate ruby flag. The count advances by a group when a fade starts. The parser receives the whole page earlier.
+- **Kuon no Kizuna** (PS2, SLPS-25136) expands names into fixed-width rows. Read the rows when the interpreter has consumed a button wait, and retain earlier rows through a continuation.
+- **Girlfriend of Steel 2nd** (PS2, SLPM-65867) joins several print commands at a text wait. **Special Edition** (PSP, ULJM05456) instead parses successive suffixes of a voiced caption.
+- **Secret of Evangelion** (PS2, SLPM-66569) appends bytes until a completion flag is set. Hiding the portrait panel leaves that flag set, so also check panel visibility.
+- **Virtue's Last Reward** (3DS, 000400000005DE00) keeps UTF-8 text and speaker strings in separate HUD objects. Strip markup and read only additions at successive waits on the same page.
+- **Kajiri Kamui Kagura** (Vita, PCSG00172) runs story text through a Shift-JIS formatter. Its caller receives the cleaned line before logging it. The prologue letter is a series of images and bypasses this path.
