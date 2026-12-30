@@ -3,6 +3,16 @@
   "system": "3ds",
   "scripts": [
     {
+      "id": "000400000005DE00",
+      "title": "Zero Escape: Virtue's Last Reward",
+      "reads": "Dialogue and speaker labels on the upper screen. Excludes cutscenes, puzzles and choices.",
+      "version": "000400000005DE00 Japanese 3DS cartridge",
+      "api": 1,
+      "file": "000400000005DE00.lua",
+      "size": 2506,
+      "sha256": "11e75eaa5ebde54e730dd34a3273446afb4feac4763681bdc6a73f0f90226bc4"
+    },
+    {
       "id": "0004000000078B00",
       "title": "レイトン教授VS逆転裁判 (Professor Layton vs. Phoenix Wright: Ace Attorney)",
       "reads": "Dialogue, narration, speakers, subtitles, and puzzles",
@@ -33,6 +43,26 @@
       }
     },
     {
+      "id": "00040000000C3600",
+      "title": "ペルソナQ シャドウ オブ ザ ラビリンス (Persona Q: Shadow of the Labyrinth)",
+      "reads": "Message window, including names and narration",
+      "version": "Japanese cartridge CTR-P-AQQJ",
+      "api": 1,
+      "file": "00040000000C3600.lua",
+      "size": 3366,
+      "sha256": "98c5834172507ace922510723f6a45df50a9dcffeb768a599dfc6556c4fcded5"
+    },
+    {
+      "id": "00040000000FA700",
+      "title": "Fate/kaleid liner プリズマ☆イリヤ (Prisma Illya)",
+      "reads": "Upper screen story conversation and speaker. No map or battles.",
+      "version": "00040000000FA700 Japanese 3DS cartridge",
+      "api": 1,
+      "file": "00040000000FA700.lua",
+      "size": 2239,
+      "sha256": "d2f64830319e33162591308bd84738488c27a8ea2c8ae5c23aacf7c2efaa4c14"
+    },
+    {
       "id": "0004000000108800",
       "title": "逆転裁判123 成歩堂セレクション (Phoenix Wright: Ace Attorney Trilogy)",
       "reads": "Dialogue",
@@ -46,6 +76,16 @@
         "size": 22633,
         "sha256": "bd2217e97e67a8ae8ad2620199fa84d60406e671e0fb4bac3464062ef4e3ba24"
       }
+    },
+    {
+      "id": "00040000001CBE00",
+      "title": "ペルソナQ2 ニュー シネマ ラビリンス (Persona Q2: New Cinema Labyrinth)",
+      "reads": "Message window, including names, narration and choices",
+      "version": "Japanese cartridge CTR-P-AQ2J",
+      "api": 1,
+      "file": "00040000001CBE00.lua",
+      "size": 4773,
+      "sha256": "175da826832b49c5556225c6da4d45793e5738f4d8891fe3f829c8c07d215559"
     }
   ]
 }
