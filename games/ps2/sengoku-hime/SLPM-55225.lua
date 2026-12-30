@@ -21,7 +21,8 @@ reader.on_frame(function()
     local raw=mem.read(0xc290e0+512*i,256)
     local name=mem.read(0xc490e0+16*i,16)
     if not raw or not name then return hide() end
-    local key=name..raw
+    -- A message can repeat the words of the one before it.
+    local key=i..name..raw
     if shown and key==last then return end
     local line,cells="",{}
     for row=0,3 do
