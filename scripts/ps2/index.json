@@ -153,6 +153,16 @@
       }
     },
     {
+      "id": "SLPM-65319",
+      "title": "EVE burst error PLUS (Premium DVD-Box)",
+      "reads": "Dialogue and narration",
+      "version": "SLPM-65319, Premium DVD-Box",
+      "api": 1,
+      "file": "SLPM-65319.lua",
+      "size": 10354,
+      "sha256": "78df47f3734796e7fba8d9f41d2202a1c661cf0e1e22b79f8c772e0327e4581f"
+    },
+    {
       "id": "SLPM-65320",
       "title": "EVE burst error PLUS",
       "reads": "Dialogue and narration",
@@ -322,6 +332,16 @@
         "size": 7690,
         "sha256": "2046062239621c280cb681dab31302dddf4739540233864f5a58a6be9fd6f2a4"
       }
+    },
+    {
+      "id": "SLPM-65867",
+      "title": "Koutetsu no Girlfriend 2nd",
+      "reads": "Dialogue and speaker in the 4:3 text panel. Other aspect ratios and choices untested.",
+      "version": "SLPM-65867 C06A0DE3",
+      "api": 1,
+      "file": "SLPM-65867.lua",
+      "size": 1962,
+      "sha256": "48b1ccce2007456b0183190459a46b91fc76a7c42ea7eb6bf07c4d48745b68b9"
     },
     {
       "id": "SLPM-65986",
@@ -555,6 +575,16 @@
       }
     },
     {
+      "id": "SLPM-66569",
+      "title": "Secret of Evangelion",
+      "reads": "Completed dialogue in the portrait window. The opening movie, portraits and map are not read.",
+      "version": "SLPM-66569 C4249976",
+      "api": 1,
+      "file": "SLPM-66569.lua",
+      "size": 1581,
+      "sha256": "0563552d111cafd4e018307d987a3a0efcc9f307f7f3e295021985321deacba0"
+    },
+    {
       "id": "SLPM-66611",
       "title": "智代アフター ～It's a Wonderful Life～ CS Edition (Tomoyo After)",
       "reads": "Dialogue, narration, speakers, and choices",
@@ -761,6 +791,16 @@
         "size": 10627,
         "sha256": "7aaaa83ebd936e7cb75b2c5ba2879b3d9f7b96de23be398bbc189cf49c873a59"
       }
+    },
+    {
+      "id": "SLPS-25136",
+      "title": "Kuon no Kizuna Sairinshou",
+      "reads": "Story pages at the two button waits. Choices and other windows not covered.",
+      "version": "SLPS-25136 001CCFA1",
+      "api": 1,
+      "file": "SLPS-25136.lua",
+      "size": 2236,
+      "sha256": "9abc40a12fbea71b46e20ad003d4f1ec6f91e5e82f8c5790d6d168f2b1bb4436"
     },
     {
       "id": "SLPS-25223",

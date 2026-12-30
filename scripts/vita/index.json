@@ -40,6 +40,16 @@
       }
     },
     {
+      "id": "PCSG00172",
+      "title": "神咒神威神楽 曙之光 (Kajiri Kamui Kagura)",
+      "reads": "Vertical story text in the right-hand panel. Excludes image letters, choices and ruby.",
+      "version": "PCSG00172 8F2068D9",
+      "api": 1,
+      "file": "PCSG00172.lua",
+      "size": 1726,
+      "sha256": "4fe6bd6eb1a203721e5d349e9ade7c6e85a4ba916b1e4d4e47f32c7b67db17c9"
+    },
+    {
       "id": "PCSG00202",
       "title": "ダンガンロンパ１・２ Reload (Danganronpa 1-2 Reload)",
       "reads": "Dialogue, narration, investigation talk, class trial talk, speakers, and choices in both games",

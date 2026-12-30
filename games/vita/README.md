@@ -1,6 +1,6 @@
 # PS Vita
 
-17 games. Made by tools/build-lists.py from the scripts' header lines.
+18 games. Made by tools/build-lists.py from the scripts' header lines.
 
 | Folder | Title | ID | What is read |
 | --- | --- | --- | --- |
@@ -11,6 +11,7 @@
 | [danganronpa-1-2-reload](danganronpa-1-2-reload/) | ダンガンロンパ１・２ Reload (Danganronpa 1-2 Reload) | [PCSG00202](danganronpa-1-2-reload/PCSG00202.lua) | Dialogue, narration, investigation talk, class trial talk, speakers, and choices in both games |
 | [fate-extella](fate-extella/) | Fate/EXTELLA | [PCSG00600](fate-extella/PCSG00600.lua) | Opening story narration with ruby |
 | [fate-hollow-ataraxia](fate-hollow-ataraxia/) | Fate/hollow ataraxia | [PCSG00386](fate-hollow-ataraxia/PCSG00386.lua) | Full-page story narration and ruby |
+| [kajiri-kamui-kagura](kajiri-kamui-kagura/) | 神咒神威神楽 曙之光 (Kajiri Kamui Kagura) | [PCSG00172](kajiri-kamui-kagura/PCSG00172.lua) | Vertical story text in the right-hand panel. Excludes image letters, choices and ruby. |
 | [oretachi-ni-tsubasa-wa-nai](oretachi-ni-tsubasa-wa-nai/) | 俺たちに翼はない (Oretachi ni Tsubasa wa Nai) | [PCSG00299](oretachi-ni-tsubasa-wa-nai/PCSG00299.lua) | Dialogue and speakers |
 | [rewrite](rewrite/) | Rewrite | [PCSG00414](rewrite/PCSG00414.lua) | Dialogue, narration, speakers, choices, and the Memory pages |
 | [sora-no-kiseki-fc](sora-no-kiseki-fc/) | 英雄伝説 空の軌跡 FC Evolution (The Legend of Heroes: Trails in the Sky, Vita) | [PCSG00488](sora-no-kiseki-fc/PCSG00488.lua) | Story and field dialogue, speakers, and furigana |

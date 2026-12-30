@@ -1,6 +1,6 @@
 # PSP
 
-17 games. Made by tools/build-lists.py from the scripts' header lines.
+19 games. Made by tools/build-lists.py from the scripts' header lines.
 
 | Folder | Title | ID | What is read |
 | --- | --- | --- | --- |
@@ -11,8 +11,10 @@
 | [da-capo](da-capo/) | D.C.I&II P.S.P. ～ダ・カーポI&II～ プラスシチュエーション ポータブル, disc 1: D.C.P.S. | [ULJM05718](da-capo/ULJM05718.lua) | Dialogue, speakers, furigana, and choices |
 | [da-capo-ii](da-capo-ii/) | D.C.I&II P.S.P. ～ダ・カーポI&II～ プラスシチュエーション ポータブル, disc 2: D.C.II P.S. | [ULJM05719](da-capo-ii/ULJM05719.lua) | Dialogue, speakers, furigana, and choices |
 | [danganronpa](danganronpa/) | ダンガンロンパ 希望の学園と絶望の高校生 (Danganronpa) | [NPJH50372](danganronpa/NPJH50372.lua) | Story dialogue, investigation talk, tutorial, and speakers |
+| [dies-irae](dies-irae/) | Dies irae ~Amantes amentes~ | [ULJM06107](dies-irae/ULJM06107.lua) | Prologue narration and furigana. Speaker plates and choices untested. |
 | [dunamis15](dunamis15/) | DUNAMIS15 | [ULJM06119](dunamis15/ULJM06119.lua) | Dialogue, speakers, and furigana |
 | [flowers](flowers/) | FLOWERS | [ULJM06390](flowers/ULJM06390.lua) | Dialogue, speakers, and choices |
+| [girlfriend-of-steel-special](girlfriend-of-steel-special/) | Koutetsu no Girlfriend Tokubetsu-hen Portable | [ULJM05456](girlfriend-of-steel-special/ULJM05456.lua) | Voiced subtitles and their speakers. Excludes movies, choices and unscripted speech. |
 | [grisaia-no-kajitsu](grisaia-no-kajitsu/) | グリザイアの果実 -LE FRUIT DE LA GRISAIA-, started from disc 1 | [ULJM06232](grisaia-no-kajitsu/ULJM06232.lua), [ULJM06233](grisaia-no-kajitsu/ULJM06233.lua) | Dialogue, speakers, and choices |
 | [my-merry-may](my-merry-may/) | My Merry May with be | [ULJM05603](my-merry-may/ULJM05603.lua) | Dialogue, narration, speakers, and choices |
 | [persona](persona/) | ペルソナ (Persona) | [ULJM05422](persona/ULJM05422.lua) | Dialogue, speakers, narration in the message window and choices |

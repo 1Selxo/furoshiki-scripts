@@ -1,6 +1,6 @@
 # PlayStation 2
 
-54 games. Made by tools/build-lists.py from the scripts' header lines.
+57 games. Made by tools/build-lists.py from the scripts' header lines.
 
 | Folder | Title | ID | What is read |
 | --- | --- | --- | --- |
@@ -20,10 +20,11 @@
 | [duel-savior-destiny](duel-savior-destiny/) | デュエルセイヴァー デスティニー (Duel Savior Destiny) | [SLPM-66139](duel-savior-destiny/SLPM-66139.lua) | Dialogue, narration, speakers and choices |
 | [ef](ef/) | ef - a fairy tale of the two. | [SLPM-55241](ef/SLPM-55241.lua) | Dialogue, narration, speakers and choices |
 | [eien-no-aselia](eien-no-aselia/) | 永遠のアセリア －この大地の果てで－ (Eien no Aselia: Kono Daichi no Hate de) | [SLPS-25468](eien-no-aselia/SLPS-25468.lua) | Dialogue, narration, speakers and choices |
-| [eve-burst-error-plus](eve-burst-error-plus/) | EVE burst error PLUS | [SLPM-65320](eve-burst-error-plus/SLPM-65320.lua) | Dialogue and narration |
+| [eve-burst-error-plus](eve-burst-error-plus/) | EVE burst error PLUS (Premium DVD-Box) | [SLPM-65319](eve-burst-error-plus/SLPM-65319.lua), [SLPM-65320](eve-burst-error-plus/SLPM-65320.lua) | Dialogue and narration |
 | [ever17](ever17/) | Ever17 -the out of infinity- Premium Edition | [SLPM-65421](ever17/SLPM-65421.lua) | Dialogue, narration, speakers, and choices |
 | [fate-stay-night-realta-nua](fate-stay-night-realta-nua/) | Fate/stay night [Realta Nua] (Extra Edition) | [SLPM-66512](fate-stay-night-realta-nua/SLPM-66512.lua), [SLPM-66513](fate-stay-night-realta-nua/SLPM-66513.lua) | Dialogue, narration, and furigana |
 | [final-fantasy-x](final-fantasy-x/) | ファイナルファンタジーX インターナショナル | [SLPS-25088](final-fantasy-x/SLPS-25088.lua) | Dialogue, speakers, subtitles, notices, and choices |
+| [girlfriend-of-steel-2nd](girlfriend-of-steel-2nd/) | Koutetsu no Girlfriend 2nd | [SLPM-65867](girlfriend-of-steel-2nd/SLPM-65867.lua) | Dialogue and speaker in the 4:3 text panel. Other aspect ratios and choices untested. |
 | [h2o](h2o/) | H2O+ -FOOTPRINTS IN THE SAND- (H2O+: Footprints in the Sand) | [SLPM-66921](h2o/SLPM-66921.lua) | Dialogue, narration, speakers, and choices |
 | [hakuouki](hakuouki/) | 薄桜鬼 〜新選組奇譚〜 (Hakuouki: Shinsengumi Kitan) | [SLPM-55064](hakuouki/SLPM-55064.lua) | Dialogue, narration, speakers, and choices |
 | [higurashi-matsuri-kakera-asobi](higurashi-matsuri-kakera-asobi/) | ひぐらしのなく頃に祭 カケラ遊び (Higurashi no Naku Koro ni Matsuri: Kakera Asobi) | [SLPM-66913](higurashi-matsuri-kakera-asobi/SLPM-66913.lua) | Dialogue, narration, speakers, and furigana |
@@ -33,6 +34,7 @@
 | [kimi-ga-nozomu-eien](kimi-ga-nozomu-eien/) | 君が望む永遠 ～Rumbling hearts～ (Rumbling Hearts) | [SLPM-65155](kimi-ga-nozomu-eien/SLPM-65155.lua) | Dialogue, narration, speakers, and choices |
 | [kira-kira](kira-kira/) | キラ☆キラ ～Rock'n'Roll Show～ (Kira Kira: Rock 'N' Roll Show) | [SLPM-55132](kira-kira/SLPM-55132.lua) | Dialogue, narration and choices |
 | [koihime-musou](koihime-musou/) | 恋姫†夢想 ～ドキッ★乙女だらけの三国志演義～ (Koihime Musou) | [SLPM-55068](koihime-musou/SLPM-55068.lua) | Dialogue, narration, speakers, the visits and the choice |
+| [kuon-no-kizuna](kuon-no-kizuna/) | Kuon no Kizuna Sairinshou | [SLPS-25136](kuon-no-kizuna/SLPS-25136.lua) | Story pages at the two button waits. Choices and other windows not covered. |
 | [little-busters](little-busters/) | リトルバスターズ！ Converted Edition (Little Busters! Converted Edition) | [SLPM-55203](little-busters/SLPM-55203.lua) | Dialogue, narration, speakers, and choices |
 | [littlewitch-romanesque](littlewitch-romanesque/) | 少女魔法学 リトルウィッチロマネスク ～アリアとカヤと黒の塔～ (Shoujo Mahou Gaku Littlewitch Romanesque) | [SLPM-66633](littlewitch-romanesque/SLPM-66633.lua) | Dialogue in balloons and message windows, narration, speakers, and furigana |
 | [metal-gear-solid-2](metal-gear-solid-2/) | METAL GEAR SOLID 2 SUBSTANCE | [SLPM-67002](metal-gear-solid-2/SLPM-67002.lua) | Codec conversations, radio calls, and cutscene subtitles |
@@ -46,6 +48,7 @@
 | [quartett](quartett/) | Quartett! ～THE STAGE OF LOVE～ (Quartett! The Stage of Love) | [SLPM-65986](quartett/SLPM-65986.lua) | Dialogue, narration, speakers, and choices |
 | [remember-11](remember-11/) | Remember11 -the age of infinity- | [SLPM-65550](remember-11/SLPM-65550.lua) | Dialogue, narration, speakers, and choices |
 | [school-days](school-days/) | School Days L×H (School Days LxH) | [SLPM-67015](school-days/SLPM-67015.lua) | Subtitles with their speakers, and choices |
+| [secret-of-evangelion](secret-of-evangelion/) | Secret of Evangelion | [SLPM-66569](secret-of-evangelion/SLPM-66569.lua) | Completed dialogue in the portrait window. The opening movie, portraits and map are not read. |
 | [shadow-hearts](shadow-hearts/) | シャドウハーツ | [SLPS-25041](shadow-hearts/SLPS-25041.lua) | Dialogue, narration, and speakers |
 | [shin-megami-tensei-nocturne](shin-megami-tensei-nocturne/) | 真・女神転生III NOCTURNE マニアクス | [SLPM-65462](shin-megami-tensei-nocturne/SLPM-65462.lua) | Dialogue and narration |
 | [shuffle](shuffle/) | SHUFFLE! ON THE STAGE | [SLPM-66134](shuffle/SLPM-66134.lua) | Dialogue, narration, speakers, and choices |

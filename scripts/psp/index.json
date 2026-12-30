@@ -68,6 +68,16 @@
       "sha256": "b01bee1ea9b866f5577cc6abca512f9bba5da7c1d31e9ba81d1ff4085f359986"
     },
     {
+      "id": "ULJM05456",
+      "title": "Koutetsu no Girlfriend Tokubetsu-hen Portable",
+      "reads": "Voiced subtitles and their speakers. Excludes movies, choices and unscripted speech.",
+      "version": "ULJM05456 1.01, 95868132",
+      "api": 1,
+      "file": "ULJM05456.lua",
+      "size": 1575,
+      "sha256": "4af1faee43a4b874dc8957b78f25f615719c99652742c006e8eb227ddeb5765c"
+    },
+    {
       "id": "ULJM05603",
       "title": "My Merry May with be",
       "reads": "Dialogue, narration, speakers, and choices",
@@ -181,6 +191,16 @@
       "file": "ULJM06081.lua",
       "size": 2630,
       "sha256": "e1423a0354b4907f460a73cae08fad233ca23048813169b278779303dfe5a361"
+    },
+    {
+      "id": "ULJM06107",
+      "title": "Dies irae ~Amantes amentes~",
+      "reads": "Prologue narration and furigana. Speaker plates and choices untested.",
+      "version": "Disc 1 ULJM06107 1.02 BFD27510",
+      "api": 1,
+      "file": "ULJM06107.lua",
+      "size": 3356,
+      "sha256": "fa9c46b65f31bbbbe5654d8f3c70ace2c1412cf7b859bdf37645d10c0adc3150"
     },
     {
       "id": "ULJM06119",
