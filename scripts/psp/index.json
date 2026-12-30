@@ -3,6 +3,16 @@
   "system": "psp",
   "scripts": [
     {
+      "id": "NPJH50329",
+      "title": "ペルソナ２ 罪 (Persona 2: Innocent Sin)",
+      "reads": "Story dialogue and speakers",
+      "version": "Japanese PSP release NPJH-50329",
+      "api": 1,
+      "file": "NPJH50329.lua",
+      "size": 2628,
+      "sha256": "f441115f89c94a14f7f0ee3f74486556ee8ef57b385466947446efaa32d96511"
+    },
+    {
       "id": "NPJH50372",
       "title": "ダンガンロンパ 希望の学園と絶望の高校生 (Danganronpa)",
       "reads": "Story dialogue, investigation talk, tutorial, and speakers",
@@ -46,6 +56,16 @@
         "size": 13934,
         "sha256": "1a6365b5f478bc98468311b355ccac1f88754e10e657f29e4564c7b0c9fc5588"
       }
+    },
+    {
+      "id": "ULJM05422",
+      "title": "ペルソナ (Persona)",
+      "reads": "Dialogue, speakers, narration in the message window and choices",
+      "version": "Japanese PSP UMD ULJM-05422",
+      "api": 1,
+      "file": "ULJM05422.lua",
+      "size": 3424,
+      "sha256": "b01bee1ea9b866f5577cc6abca512f9bba5da7c1d31e9ba81d1ff4085f359986"
     },
     {
       "id": "ULJM05603",
@@ -151,6 +171,16 @@
         "size": 9906,
         "sha256": "e98709f1afa2437a1048f814a6ba6769d88716d698a032100daa7e6dff9dceb3"
       }
+    },
+    {
+      "id": "ULJM06081",
+      "title": "ペルソナ２ 罰 (Persona 2: Eternal Punishment)",
+      "reads": "Story dialogue and speakers",
+      "version": "Japanese PSP UMD ULJM-06081",
+      "api": 1,
+      "file": "ULJM06081.lua",
+      "size": 2630,
+      "sha256": "e1423a0354b4907f460a73cae08fad233ca23048813169b278779303dfe5a361"
     },
     {
       "id": "ULJM06119",

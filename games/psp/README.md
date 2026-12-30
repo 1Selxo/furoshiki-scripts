@@ -1,6 +1,6 @@
 # PSP
 
-14 games. Made by tools/build-lists.py from the scripts' header lines.
+17 games. Made by tools/build-lists.py from the scripts' header lines.
 
 | Folder | Title | ID | What is read |
 | --- | --- | --- | --- |
@@ -15,6 +15,9 @@
 | [flowers](flowers/) | FLOWERS | [ULJM06390](flowers/ULJM06390.lua) | Dialogue, speakers, and choices |
 | [grisaia-no-kajitsu](grisaia-no-kajitsu/) | グリザイアの果実 -LE FRUIT DE LA GRISAIA-, started from disc 1 | [ULJM06232](grisaia-no-kajitsu/ULJM06232.lua), [ULJM06233](grisaia-no-kajitsu/ULJM06233.lua) | Dialogue, speakers, and choices |
 | [my-merry-may](my-merry-may/) | My Merry May with be | [ULJM05603](my-merry-may/ULJM05603.lua) | Dialogue, narration, speakers, and choices |
+| [persona](persona/) | ペルソナ (Persona) | [ULJM05422](persona/ULJM05422.lua) | Dialogue, speakers, narration in the message window and choices |
+| [persona-2-eternal-punishment](persona-2-eternal-punishment/) | ペルソナ２ 罰 (Persona 2: Eternal Punishment) | [ULJM06081](persona-2-eternal-punishment/ULJM06081.lua) | Story dialogue and speakers |
+| [persona-2-innocent-sin](persona-2-innocent-sin/) | ペルソナ２ 罪 (Persona 2: Innocent Sin) | [NPJH50329](persona-2-innocent-sin/NPJH50329.lua) | Story dialogue and speakers |
 | [sora-no-kiseki-fc](sora-no-kiseki-fc/) | 英雄伝説 空の軌跡FC (The Legend of Heroes: Trails in the Sky, PSP) | [ULJM05170](sora-no-kiseki-fc/ULJM05170.lua) | Story and field dialogue, speakers, furigana, and choices |
 | [steins-gate](steins-gate/) | STEINS;GATE (PSP) | [ULJM05887](steins-gate/ULJM05887.lua) | Dialogue, speakers, furigana, and phone emails |
 | [tokimeki-memorial](tokimeki-memorial/) | ときめきメモリアル forever with you (Tokimeki Memorial Forever with You) | [ULJM05078](tokimeki-memorial/ULJM05078.lua) | Dialogue, speakers, and choices |

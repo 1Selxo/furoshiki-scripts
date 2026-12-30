@@ -33,6 +33,16 @@
       }
     },
     {
+      "id": "00040000000C3600",
+      "title": "ペルソナQ シャドウ オブ ザ ラビリンス (Persona Q: Shadow of the Labyrinth)",
+      "reads": "Message window, including names and narration",
+      "version": "Japanese cartridge CTR-P-AQQJ",
+      "api": 1,
+      "file": "00040000000C3600.lua",
+      "size": 3366,
+      "sha256": "98c5834172507ace922510723f6a45df50a9dcffeb768a599dfc6556c4fcded5"
+    },
+    {
       "id": "0004000000108800",
       "title": "逆転裁判123 成歩堂セレクション (Phoenix Wright: Ace Attorney Trilogy)",
       "reads": "Dialogue",
