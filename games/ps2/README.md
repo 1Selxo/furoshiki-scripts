@@ -1,6 +1,6 @@
 # PlayStation 2
 
-57 games. Made by tools/build-lists.py from the scripts' header lines.
+59 games. Made by tools/build-lists.py from the scripts' header lines.
 
 | Folder | Title | ID | What is read |
 | --- | --- | --- | --- |
@@ -23,6 +23,7 @@
 | [eve-burst-error-plus](eve-burst-error-plus/) | EVE burst error PLUS (Premium DVD-Box) | [SLPM-65319](eve-burst-error-plus/SLPM-65319.lua), [SLPM-65320](eve-burst-error-plus/SLPM-65320.lua) | Dialogue and narration |
 | [ever17](ever17/) | Ever17 -the out of infinity- Premium Edition | [SLPM-65421](ever17/SLPM-65421.lua) | Dialogue, narration, speakers, and choices |
 | [fate-stay-night-realta-nua](fate-stay-night-realta-nua/) | Fate/stay night [Realta Nua] (Extra Edition) | [SLPM-66512](fate-stay-night-realta-nua/SLPM-66512.lua), [SLPM-66513](fate-stay-night-realta-nua/SLPM-66513.lua) | Dialogue, narration, and furigana |
+| [fate-unlimited-codes](fate-unlimited-codes/) | フェイト/アンリミテッドコード (Fate/Unlimited Codes) | [SLPM-55108](fate-unlimited-codes/SLPM-55108.lua) | Arcade story dialogue. Portraits have no speaker labels. |
 | [final-fantasy-x](final-fantasy-x/) | ファイナルファンタジーX インターナショナル | [SLPS-25088](final-fantasy-x/SLPS-25088.lua) | Dialogue, speakers, subtitles, notices, and choices |
 | [girlfriend-of-steel-2nd](girlfriend-of-steel-2nd/) | Koutetsu no Girlfriend 2nd | [SLPM-65867](girlfriend-of-steel-2nd/SLPM-65867.lua) | Dialogue and speaker in the 4:3 text panel. Other aspect ratios and choices untested. |
 | [h2o](h2o/) | H2O+ -FOOTPRINTS IN THE SAND- (H2O+: Footprints in the Sand) | [SLPM-66921](h2o/SLPM-66921.lua) | Dialogue, narration, speakers, and choices |
@@ -49,6 +50,7 @@
 | [remember-11](remember-11/) | Remember11 -the age of infinity- | [SLPM-65550](remember-11/SLPM-65550.lua) | Dialogue, narration, speakers, and choices |
 | [school-days](school-days/) | School Days L×H (School Days LxH) | [SLPM-67015](school-days/SLPM-67015.lua) | Subtitles with their speakers, and choices |
 | [secret-of-evangelion](secret-of-evangelion/) | Secret of Evangelion | [SLPM-66569](secret-of-evangelion/SLPM-66569.lua) | Completed dialogue in the portrait window. The opening movie, portraits and map are not read. |
+| [sengoku-hime](sengoku-hime/) | 戦極姫 ～戦乱に舞う乙女達～ (Sengoku Hime) | [SLPM-55225](sengoku-hime/SLPM-55225.lua) | Event dialogue and narration, including speaker. No strategy UI. |
 | [shadow-hearts](shadow-hearts/) | シャドウハーツ | [SLPS-25041](shadow-hearts/SLPS-25041.lua) | Dialogue, narration, and speakers |
 | [shin-megami-tensei-nocturne](shin-megami-tensei-nocturne/) | 真・女神転生III NOCTURNE マニアクス | [SLPM-65462](shin-megami-tensei-nocturne/SLPM-65462.lua) | Dialogue and narration |
 | [shuffle](shuffle/) | SHUFFLE! ON THE STAGE | [SLPM-66134](shuffle/SLPM-66134.lua) | Dialogue, narration, speakers, and choices |

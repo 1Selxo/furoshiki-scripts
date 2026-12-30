@@ -53,6 +53,16 @@
       "sha256": "98c5834172507ace922510723f6a45df50a9dcffeb768a599dfc6556c4fcded5"
     },
     {
+      "id": "00040000000FA700",
+      "title": "Fate/kaleid liner プリズマ☆イリヤ (Prisma Illya)",
+      "reads": "Upper screen story conversation and speaker. No map or battles.",
+      "version": "00040000000FA700 Japanese 3DS cartridge",
+      "api": 1,
+      "file": "00040000000FA700.lua",
+      "size": 2239,
+      "sha256": "d2f64830319e33162591308bd84738488c27a8ea2c8ae5c23aacf7c2efaa4c14"
+    },
+    {
       "id": "0004000000108800",
       "title": "逆転裁判123 成歩堂セレクション (Phoenix Wright: Ace Attorney Trilogy)",
       "reads": "Dialogue",

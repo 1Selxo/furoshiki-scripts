@@ -3,6 +3,16 @@
   "system": "psp",
   "scripts": [
     {
+      "id": "NPJH50247",
+      "title": "Fate/EXTRA",
+      "reads": "Completed story paragraphs and portrait dialogue with names. Excludes choices and combat.",
+      "version": "NPJH50247 590929EE",
+      "api": 1,
+      "file": "NPJH50247.lua",
+      "size": 3113,
+      "sha256": "c1f107f2a00b835f209fb007146f80b056152c5b788937f3dd779d52e0237158"
+    },
+    {
       "id": "NPJH50329",
       "title": "ペルソナ２ 罪 (Persona 2: Innocent Sin)",
       "reads": "Story dialogue and speakers",
@@ -56,6 +66,16 @@
         "size": 13934,
         "sha256": "1a6365b5f478bc98468311b355ccac1f88754e10e657f29e4564c7b0c9fc5588"
       }
+    },
+    {
+      "id": "ULJM05266",
+      "title": "フェイト/タイガーころしあむ (Fate/Tiger Colosseum)",
+      "reads": "Story mode speech balloons. No scrolling introduction or battle UI.",
+      "version": "ULJM05266 1.01 F0E70D3D",
+      "api": 1,
+      "file": "ULJM05266.lua",
+      "size": 2098,
+      "sha256": "5b06eab6e2bb3ef1e2acfb921beaa6617a389ce50fa9ba0e9407c1b5d8b7f95d"
     },
     {
       "id": "ULJM05422",
@@ -138,6 +158,16 @@
       }
     },
     {
+      "id": "ULJM05774",
+      "title": "戦極姫２・嵐 ～百華、戦乱辰風の如く～ (Sengoku Hime 2)",
+      "reads": "Event dialogue, speaker and narration. No strategy interface or choices.",
+      "version": "ULJM05774 1.03 121004D3",
+      "api": 1,
+      "file": "ULJM05774.lua",
+      "size": 1735,
+      "sha256": "af5404f0c017bf1418f1fdbc28090a9686e191ecd19fd3725c58e46a499fe172"
+    },
+    {
       "id": "ULJM05821",
       "title": "CHAOS;HEAD らぶChu☆Chu! (Chaos;Head Love Chu Chu!)",
       "reads": "Dialogue, narration, and furigana",
@@ -181,6 +211,16 @@
         "size": 9906,
         "sha256": "e98709f1afa2437a1048f814a6ba6769d88716d698a032100daa7e6dff9dceb3"
       }
+    },
+    {
+      "id": "ULJM06004",
+      "title": "戦極姫３ ～天下を切り裂く光と影～ (Sengoku Hime 3)",
+      "reads": "Event dialogue, speaker and narration. No strategy interface or choices.",
+      "version": "ULJM06004 1.02 C9ABBD4A",
+      "api": 1,
+      "file": "ULJM06004.lua",
+      "size": 1729,
+      "sha256": "0176f70a87f21798f419285c350743cdb6b75eb81feb1479268e26e0dc1a0f60"
     },
     {
       "id": "ULJM06081",
@@ -246,6 +286,16 @@
         "size": 11230,
         "sha256": "e4257f5851a2f362b673e91b4379c4f928e9e1de1bac78b4a5bda27363f82762"
       }
+    },
+    {
+      "id": "ULJM06330",
+      "title": "戦極姫４ ～争覇百計、花守る誓い～ (Sengoku Hime 4)",
+      "reads": "Event dialogue, speaker and narration. No strategy interface or choices.",
+      "version": "ULJM06330 1.04 6192F559",
+      "api": 1,
+      "file": "ULJM06330.lua",
+      "size": 1743,
+      "sha256": "921db914c5b8c45a201bfcfc7c70b8758f4a3f38850a139a7f1a4cb6dbc5019c"
     },
     {
       "id": "ULJM06390",

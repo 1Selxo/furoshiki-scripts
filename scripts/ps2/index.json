@@ -33,6 +33,23 @@
       }
     },
     {
+      "id": "SLPM-55108",
+      "title": "フェイト/アンリミテッドコード (Fate/Unlimited Codes)",
+      "reads": "Arcade story dialogue. Portraits have no speaker labels.",
+      "version": "SLPM-55108 3AF675BA",
+      "api": 1,
+      "file": "SLPM-55108.lua",
+      "size": 1905,
+      "sha256": "3d9a4dbab22311e31113912b35030f967716caaffb9394ffd90257e7d0cc13d6",
+      "data": [
+        {
+          "file": "SLPM-55108.charset",
+          "size": 6253,
+          "sha256": "d5a3d471c2cd923725209bf085d3227d2fdfbfcd427f2715996c5efd866e465d"
+        }
+      ]
+    },
+    {
       "id": "SLPM-55132",
       "title": "キラ☆キラ ～Rock'n'Roll Show～ (Kira Kira: Rock 'N' Roll Show)",
       "reads": "Dialogue, narration and choices",
@@ -61,6 +78,16 @@
         "size": 10394,
         "sha256": "2086672448206f49517b7ecd29a8741681f2a1a3157514fede06d21a01eda649"
       }
+    },
+    {
+      "id": "SLPM-55225",
+      "title": "戦極姫 ～戦乱に舞う乙女達～ (Sengoku Hime)",
+      "reads": "Event dialogue and narration, including speaker. No strategy UI.",
+      "version": "SLPM-55225 5F8A471D",
+      "api": 1,
+      "file": "SLPM-55225.lua",
+      "size": 1833,
+      "sha256": "019433842b01d9e958c32f8c233a7cbbb1394c4281caad151ee515d7eed88769"
     },
     {
       "id": "SLPM-55241",

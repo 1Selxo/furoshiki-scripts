@@ -117,6 +117,23 @@
       }
     },
     {
+      "id": "PCSG00352",
+      "title": "ROBOTICS;NOTES ELITE",
+      "reads": "Story text and speaker fields. No phone, TIPS or menus.",
+      "version": "PCSG00352 1.02 5409CF98",
+      "api": 1,
+      "file": "PCSG00352.lua",
+      "size": 2775,
+      "sha256": "c3d744d2548c172e04896a771186b39772db4bbf42953014d313801fc796b8a2",
+      "data": [
+        {
+          "file": "PCSG00352.charset",
+          "size": 10873,
+          "sha256": "2fed5ed50de201176a1d8bc117943f642ff6d62dd856a7f3756b042a347c60d4"
+        }
+      ]
+    },
+    {
       "id": "PCSG00386",
       "title": "Fate/hollow ataraxia",
       "reads": "Full-page story narration and ruby",

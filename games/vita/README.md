@@ -1,6 +1,6 @@
 # PS Vita
 
-18 games. Made by tools/build-lists.py from the scripts' header lines.
+19 games. Made by tools/build-lists.py from the scripts' header lines.
 
 | Folder | Title | ID | What is read |
 | --- | --- | --- | --- |
@@ -14,6 +14,7 @@
 | [kajiri-kamui-kagura](kajiri-kamui-kagura/) | 神咒神威神楽 曙之光 (Kajiri Kamui Kagura) | [PCSG00172](kajiri-kamui-kagura/PCSG00172.lua) | Vertical story text in the right-hand panel. Excludes image letters, choices and ruby. |
 | [oretachi-ni-tsubasa-wa-nai](oretachi-ni-tsubasa-wa-nai/) | 俺たちに翼はない (Oretachi ni Tsubasa wa Nai) | [PCSG00299](oretachi-ni-tsubasa-wa-nai/PCSG00299.lua) | Dialogue and speakers |
 | [rewrite](rewrite/) | Rewrite | [PCSG00414](rewrite/PCSG00414.lua) | Dialogue, narration, speakers, choices, and the Memory pages |
+| [robotics-notes-elite](robotics-notes-elite/) | ROBOTICS;NOTES ELITE | [PCSG00352](robotics-notes-elite/PCSG00352.lua) | Story text and speaker fields. No phone, TIPS or menus. |
 | [sora-no-kiseki-fc](sora-no-kiseki-fc/) | 英雄伝説 空の軌跡 FC Evolution (The Legend of Heroes: Trails in the Sky, Vita) | [PCSG00488](sora-no-kiseki-fc/PCSG00488.lua) | Story and field dialogue, speakers, and furigana |
 | [steins-gate-0](steins-gate-0/) | STEINS;GATE 0 | [PCSG00673](steins-gate-0/PCSG00673.lua) | Dialogue, narration, speakers, furigana, full pages, RINE messages and the replies they offer, TIPS |
 | [steins-gate-hiyoku-renri](steins-gate-hiyoku-renri/) | STEINS;GATE 比翼恋理のだーりん (Steins;Gate: My Darling's Embrace) | [PCSG00146](steins-gate-hiyoku-renri/PCSG00146.lua) | Dialogue, narration, speakers, furigana, the phone's mails and the replies they offer |
