@@ -1,0 +1,89 @@
+furoshiki-recording 1
+game SLPM-66569
+script SLPM-66569.lua
+cpu 4 0 ffffffffffffffff
+module 0 2000000 C4249976 main
+load 3886
+f 3886
+r 842e34 4 +4
+f 4346
+r 842e34 4 01000000
+r 842e3c 4 02000000
+r 845144 4 01000000
+r 842e44 4 712e8400
+r 842e48 41 8c958de88163816382a981420a944396b182cd96b38e96908b8d7382b582bd82e782b582a282c88142
+t {"channel":"dialogue","speaker":"","text":"剣崎……か。任務は無事遂行したらしいな。","id":"81d17672e214b281","window":"message"}
+l d7b455bbd63cecaa 20 message
+f 4976
+r 845144 4 +4
+c message
+f 5294
+r 845144 4 01000000
+l d7b455bbd63cecaa 20 message
+f 5363
+r 842e34 4 +4
+c message
+f 5426
+r 842e34 4 01000000
+r 842e44 4 7e2e8400
+r 842e48 54 82cd82a281420a97e182cc95a882cd914495d682c582d082c691ab90e682c90a939e928582b582c482a282e982cd82b882c582b78142
+t {"channel":"dialogue","speaker":"","text":"はい。例の物は船便でひと足先に到着しているはずです。","id":"9ba0d8338faebee3","window":"message"}
+l 618a661a287331e4 26 message
+f 5453
+r 842e34 4 +4
+c message
+f 5478
+r 842e34 4 01000000
+r 842e44 4 542e8400
+r 842e48 12 95b782a282c482a282e98142
+t {"channel":"dialogue","speaker":"","text":"聞いている。","id":"2f6cc38dab48d78d","window":"message"}
+l caecefe07d1b13ea 6 message
+f 5546
+r 842e34 4 +4
+c message
+f 5609
+r 842e34 4 01000000
+r 842e44 4 7d2e8400
+r 842e48 53 82c882c982a996e291e882c582e082a082e882dc82b582bd82a981418e6997df81420a82b29573969e82bb82a482c582b782aa8142
+t {"channel":"dialogue","speaker":"","text":"なにか問題でもありましたか、司令。ご不満そうですが。","id":"ca8e432219dbac27","window":"message"}
+l d3e3feabc17f6856 26 message
+f 5635
+r 842e34 4 +4
+c message
+f 5709
+r 842e34 4 01000000
+r 842e44 4 872e8400
+r 842e48 63 83418381838a834a91e682518e7895948fc196c582c982c282a282c482cd81410a967b959493e082c582e0895c82aa97a782bf8e6e82df82c482a282e98142
+t {"channel":"dialogue","speaker":"","text":"アメリカ第２支部消滅については、本部内でも噂が立ち始めている。","id":"63b63fce4799a868","window":"message"}
+l 747d4569e4b0836b 31 message
+f 5752
+r 842e34 4 +4
+c message
+f 5839
+r 842e34 4 01000000
+r 842e44 4 a02e8400
+r 842e48 88 834c837e82e082ed82a982c182c482a282e982be82eb82a482aa81410a8da189f182cc944396b1908b8d7382c98ddb82b582c482cd81410a8a4f959482c991bd8fad82c882e882c682e089658bbf82aa82a082c182bd8142
+t {"channel":"dialogue","speaker":"","text":"キミもわかっているだろうが、今回の任務遂行に際しては、外部に多少なりとも影響があった。","id":"d3553c18d378ad8d","window":"message"}
+l ead66adc2f0a4c8e 43 message
+f 5865
+r 842e34 4 +4
+c message
+f 5918
+r 842e34 4 01000000
+r 842e44 4 7d2e8400
+r 842e48 53 82c282a282c482cd939696ca8141834c837e82c982cd0a836c838b8374967b959493e082c582cc8bce96b182f096bd82b682e98142
+t {"channel":"dialogue","speaker":"","text":"ついては当面、キミにはネルフ本部内での勤務を命じる。","id":"93c8faebf421aaa8","window":"message"}
+l 42a0a368d8145c55 26 message
+f 5943
+r 842e34 4 +4
+c message
+f 5994
+r 842e34 4 01000000
+r 842e44 4 6f2e8400
+r 842e48 39 82ed82a982e882dc82b582bd81420a93e08bce814182c682a282a482b182c682c582b782cb8142
+t {"channel":"dialogue","speaker":"","text":"わかりました。内勤、ということですね。","id":"487b4f4513ebc25d","window":"message"}
+l aedd0ba1eee18816 19 message
+f 6028
+r 842e34 4 +4
+c message
+end 6050
