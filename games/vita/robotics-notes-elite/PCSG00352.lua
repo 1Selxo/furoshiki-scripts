@@ -3,7 +3,10 @@
 -- reader: version PCSG00352 1.02 5409CF98
 -- reader: reads Story text and speaker fields. No phone, TIPS or menus.
 -- MAGES character order from [DC]'s ROBOTICS;NOTES ELITE table
--- (0xDC00/scripts), checked against this release's script and live text.
+-- (0xDC00/scripts), checked against this release's script and live text. That table is
+-- based on the Committee of Zero's sc3tools. Both are under the MIT License
+-- (https://opensource.org/license/mit): Copyright (c) 2021 0xDC00, and
+-- Copyright (c) Committee of Zero.
 -- See also the MAGES control codes in the STEINS;GATE 0 Vita profile.
 if reader.build_id~="5409CF98" then error("Expected PCSG00352 5409CF98") end
 
