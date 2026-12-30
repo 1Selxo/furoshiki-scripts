@@ -29,7 +29,8 @@ reader.on_frame(function()
     local name=field(0x08009d8c,24)
     local a,b=field(0x0800b080,66),field(0x0800b490,66)
     if not name or not a or not b or a:match("^ *$") then
-        pending=nil
+        -- The rows are blank before each message, which can repeat the last one.
+        pending,last=nil,nil
         return hide()
     end
     -- The pane may be updated one character at a time.
