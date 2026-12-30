@@ -6,15 +6,21 @@
 -- The display list preserves multiple paragraphs. Each carries its origin,
 -- row pitch, buffer and number of characters already drawn.
 if reader.build_id ~= "590929EE" then error("Expected NPJH50247 590929EE") end
--- A second text command draws the portrait label in a fixed-width field.
+-- A second text command draws the portrait label in a fixed-width field. The
+-- label's position can also stand in data left over from an earlier list, so
+-- take the first match that is a text command.
 local function label(a)
     local commands=mem.read(a,2048)
+    if not commands then return "" end
     local sig=string.pack("<ff",56,253)
-    local i=commands and commands:find(sig,1,true)
-    if not i or i<9 then return "" end
-    local p=a+i-9
-    if mem.u32(p)==4 and mem.u32(p+72)==p+88 then
-        return text.sjis(mem.cstr(p+88,64) or "")
+    local i=commands:find(sig,9,true)
+    while i do
+        local at=i-8
+        if at+151<=#commands and string.unpack("<I4",commands,at)==4
+            and string.unpack("<I4",commands,at+72)==a+at-1+88 then
+            return text.sjis(commands:sub(at+88,at+151):match("^[^%z]*"))
+        end
+        i=commands:find(sig,i+1,true)
     end
     return ""
 end
