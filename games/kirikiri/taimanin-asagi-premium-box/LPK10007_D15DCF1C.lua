@@ -1,0 +1,6 @@
+-- reader: no hooks
+-- reader: console kirikiri
+-- reader: title 対魔忍アサギ PREMIUM BOX (Taimanin Asagi Premium Box)
+-- reader: reads Untested KAG page parser for dialogue, narration, speakers, ruby and choices
+-- reader: version Japanese PC, KiriKiri 2, LPK-10007.exe with data.xp3
+-- reader: uses kirikiri-lilith

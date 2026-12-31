@@ -1,0 +1,6 @@
+-- reader: no hooks
+-- reader: console kirikiri
+-- reader: title 対魔忍ムラサキ～くノ一傀儡奴隷に堕つ～ (Taimanin Murasaki Kunoichi Kairai Dorei ni Otsu)
+-- reader: reads Untested KAG page parser for dialogue, narration, speakers, ruby and choices
+-- reader: version Japanese PC, KiriKiri 2, LBK-30040.exe with data.xp3
+-- reader: uses kirikiri-lilith

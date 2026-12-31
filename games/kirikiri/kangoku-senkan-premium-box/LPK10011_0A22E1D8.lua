@@ -1,0 +1,6 @@
+-- reader: no hooks
+-- reader: console kirikiri
+-- reader: title 監獄戦艦 PREMIUM BOX (Kangoku Senkan Premium Box)
+-- reader: reads Untested KAG page parser for dialogue, narration, speakers, ruby and choices
+-- reader: version Japanese PC, KiriKiri 2, LPK-10011.exe with data.xp3
+-- reader: uses kirikiri-lilith

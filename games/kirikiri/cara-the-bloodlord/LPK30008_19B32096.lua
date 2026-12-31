@@ -1,0 +1,6 @@
+-- reader: no hooks
+-- reader: console kirikiri
+-- reader: title カーラ The Blood Lord (Cara the Bloodlord)
+-- reader: reads Untested KAG page parser for dialogue, narration, speakers, ruby and choices
+-- reader: version Japanese PC, KiriKiri 2, LPK-30008.exe with data.xp3
+-- reader: uses kirikiri-lilith

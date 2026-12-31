@@ -1,0 +1,6 @@
+-- reader: no hooks
+-- reader: console kirikiri
+-- reader: title 鋼鉄の魔女アンネローゼ (Witch of Steel Annerose)
+-- reader: reads Untested KAG page parser for dialogue, narration, speakers, ruby and choices
+-- reader: version Japanese PC, KiriKiri 2, LBK-30048.exe with data.xp3
+-- reader: uses kirikiri-lilith
