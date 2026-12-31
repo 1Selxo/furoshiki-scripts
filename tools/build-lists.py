@@ -24,7 +24,7 @@ NOTE = ("This folder is made from games/ by tools/build-lists.py (CI runs it aft
 
 # Consoles that Furoshiki 0.8.2 for Android asks for and that have no scripts here: an empty list, as a
 # missing one is shown to the user as an error.
-EMPTY = ("pc98", "saturn")
+EMPTY = ("saturn",)
 
 
 def wanted():
@@ -63,7 +63,8 @@ def wanted():
 NAMES = {"ps1": "PlayStation", "ps2": "PlayStation 2", "psp": "PSP", "dreamcast": "Dreamcast",
          "3ds": "Nintendo 3DS", "nds": "Nintendo DS", "vita": "PS Vita",
          "switch": "Nintendo Switch", "system4": "System 4 (PC)", "bgi": "BGI (PC)",
-         "lucifen": "Lucifen (PC)", "nscripter": "NScripter (PC)"}
+         "lucifen": "Lucifen (PC)", "nscripter": "NScripter (PC)",
+         "siglus": "Siglus (PC)", "pc98": "PC-98"}
 
 
 def catalogues():

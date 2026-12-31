@@ -114,6 +114,18 @@ List the files on the disc or in the installed game first. They tell you more th
 - **Typical encoding:** UTF-8, as the core gives it.
 - **What to look for:** Played in Furoshiki's NScripter core, which has no processor to hook. The core shows a block of memory with the page's text, every character's place, the choices and the backlog, so a new game should need only a title script with `-- reader: uses nscripter`. A page fills the screen and is read in pieces, one for each click.
 
+## Siglus (PC)
+
+- **Reference scripts:** `engines/siglus/siglus/engine-siglus.lua`, which reads the game text, and `games/siglus/tsukikana/SIGLUS_A2CA8989.lua`, which only sets the game's title and selects the engine script.
+- **Typical encoding:** UTF-8, as provided by the core.
+- **What to look for:** Games run in Furoshiki's Siglus core, which has no processor to hook. The core exposes a block of memory containing the line, its speaker, each character's position, choices, phone messages, and the backlog, so a new game should only need a title script with `-- reader: uses siglus`. Only Tsuki no Kanata de Aimashou has been tested so far.
+
+## PC-98
+
+- **Reference script:** `engines/pc98/pc98/engine-pc98.lua`, which reads every game that draws its text with the PC-98's built-in font. Individual games do not need their own scripts.
+- **Typical encoding:** The built-in font's JIS codes, which the core reports as the game draws them.
+- **What to look for:** Text that a game draws as graphics cannot be read this way. This is common in fan translations.
+
 ## Scripts with no shared engine
 
 No other script here is known to share an engine with these games. Another title from the same developer might, so check the script first, but expect to search memory from scratch: `amagami`, `aoi-shiro`, `ar-tonelico`, `canvas`, `canvas-2`, `cartagra`, `duel-savior-destiny`, `ef`, `eien-no-aselia`, `eve-burst-error-plus`, `kimi-ga-nozomu-eien`, `kira-kira`, `koihime-musou`, `littlewitch-romanesque`, `otome-wa-boku-ni-koishiteru`, `phantom-of-inferno`, `quartett`, `school-days`, `shadow-hearts`, `shuffle`, `silent-hill-2`, `soul-link`, `super-robot-taisen-og`, `toheart`, `toheart-2`, `utawarerumono`, and `wind` in `games/ps2/`, plus `white-album-2` in `games/vita/`.

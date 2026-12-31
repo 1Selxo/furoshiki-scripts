@@ -1,6 +1,6 @@
 -- reader: title ペルソナ５ ザ・ロイヤル (Persona 5 Royal)
 -- reader: version Japanese Switch 1.0.0
--- reader: reads Dialogue, speaker names, and party chatter, plus choices (untested in-game)
+-- reader: reads Dialogue, speaker names, party chatter, and choices
 -- reader: no hooks
 -- Character map adapted from 0xDC00/scripts, Persona 5 Royal by
 -- Koukdw & [DC] and libPCAtlus.js. https://github.com/0xDC00/scripts
@@ -100,17 +100,25 @@ for _, code in utf8.codes(charset) do glyphs[#glyphs + 1] = utf8.char(code) end
 -- The game keeps its message windows in a list that starts at LIST:
 --   node    +0x08 next node, +0x10 number, +0x18 window
 --   window  +0x00 state, +0x08 message file, +0x20 name's line, +0x30 message (0: none),
---           +0x38 last text line, +0x4a page, +0x68 choice's message, +0x70 last answer's line
+--           +0x38 last text line, +0x4a page, +0x68 choice's message, +0x70 last answer's line,
+--           +0x318 kind of box, +0x348 box
 --   line    +0x04 left edge * 16, +0x08 top edge * 8, +0x0c width, +0x28 first letter,
 --           +0x30 last letter, +0x38 previous line or answer, all on a 1920x1080 screen
 --   letter  +0x00 code, +0x0c width, +0x18 colour (low byte: opacity), +0x40 next letter
 -- The state's low byte is 3 while a page is typed out and 4 once the game waits on it. Party
 -- chatter reaches 4 only as it leaves, so a page also counts as shown when its last letter does.
+-- Bits 12 to 14 of the state are 1 as a choice opens, 2 while it waits and 3 once it is
+-- answered, when only the chosen answer is left in the list.
 -- A message holds its page count at +0x18 and its speaker's number at +0x1a, -1 for none.
+-- Answers are drawn by the box, and their own lines stay off screen. The box keeps x, y and
+-- an angle in degrees for each answer, on a 1280x720 screen; x is -1000 while one is hidden.
+-- PLACES says where that table starts in each kind of box that can show answers.
+local PLACES={[0]=0x28,[1]=0x78,[5]=0x2c,[6]=0x3c,[10]=0x28,[11]=0x78,[12]=0x78}
 local LIST=reader.base+0x231A7C8
 -- Bit 0: the 3D scene is drawn. The log and the menus turn it off when they cover the screen.
 local SCENE=reader.base+0x1DFF7E4
 local TYPING,SHOWN=3,4
+local OPENING,WAITING=1,2
 local HEIGHT=44
 
 local function s16(a) local v=mem.u16(a) return v and (v>=0x8000 and v-0x10000 or v) end
@@ -120,11 +128,17 @@ local function character(code)
     return glyphs[128*((code>>8)-0x80)+(code&0xff)-0x60+1]
 end
 
--- The letters drawn in one line and their cells.
-local function read_line(line,out,cells)
+-- The letters drawn in one line and their cells. With a place, the line starts that far
+-- along from it and follows its angle; a place of false leaves the letters without cells.
+local function read_line(line,out,cells,place,along)
     local x,y,width=mem.s32(line+4),mem.s32(line+8),mem.s32(line+12)
     if not x or not y or not width then return end
     x,y=x/16,y/8
+    local dx,dy=1,0
+    if place then
+        dx,dy=math.cos(place[3]),math.sin(place[3])
+        x,y=place[1]+along*dx,place[2]+along*dy
+    end
     local letters,total={},0
     local letter=mem.u64(line+0x28)
     while letter and letter~=0 and #letters<128 do
@@ -141,29 +155,39 @@ local function read_line(line,out,cells)
         local c=character(l[1])
         if c then
             out[#out+1]=c
-            cells[#cells+1]={x,y,w,HEIGHT}
+            cells[#cells+1]=place~=false and {x,y,w*dx,HEIGHT}
         end
-        x=x+w
+        x,y=x+w*dx,y+w*dy
     end
 end
 
--- The lines chained to this one, the last one drawn, from the top down.
-local function lines(line)
-    local list,top={},{}
-    while line and line~=0 and #list<16 and not top[line] do
-        list[#list+1]=line
-        top[line]=mem.s32(line+8) or 0
+-- The rows chained to this line, the last one drawn, from the top down. A name put into the
+-- text splits its row into several lines at the same height; they are put together here.
+local function rows(line)
+    local list,seen={},{}
+    while line and line~=0 and #list<32 and not seen[line] do
+        list[#list+1]={line=line,x=mem.s32(line+4) or 0,y=mem.s32(line+8) or 0}
+        seen[line]=true
         line=mem.u64(line+0x38)
     end
-    table.sort(list,function(a,b) return top[a]<top[b] end)
-    return list
+    table.sort(list,function(a,b) if a.y~=b.y then return a.y<b.y end return a.x<b.x end)
+    local out={}
+    for _,part in ipairs(list) do
+        local row=out[#out]
+        if not row or row[1].y~=part.y then row={} out[#out+1]=row end
+        row[#row+1]=part
+    end
+    return out
 end
 
-local function read_lines(list)
+local function read_rows(list,places)
     local out,cells={},{}
-    for i,line in ipairs(list) do
+    for i,row in ipairs(list) do
         if i>1 then out[#out+1]="\n" cells[#cells+1]=false end
-        read_line(line,out,cells)
+        for _,part in ipairs(row) do
+            local place=places and (places[i] or false)
+            read_line(part.line,out,cells,place,(part.x-row[1].x)/16)
+        end
     end
     return table.concat(out),cells
 end
@@ -187,7 +211,7 @@ local function place(name,seen,cells)
         seen.cells=nil
         return
     end
-    if same_cells(seen.cells,cells) then return end
+    if not cells or same_cells(seen.cells,cells) then return end
     seen.cells=cells
     reader.layout(name,{space={1920,1080},glyphs=cells})
 end
@@ -218,20 +242,42 @@ local function read_message(number,window,state)
     if not message or message==0 or not is_shown(window,state) then return end
     local page,pages=mem.u16(window+0x4a),mem.u16(message+0x18)
     if not page or not pages or page>=pages then return end
-    local text,cells=read_lines(lines(mem.u64(window+0x38)))
+    local text,cells=read_rows(rows(mem.u64(window+0x38)))
     if not text:find("%S") then return end
     local speaker=""
     if s16(message+0x1a)>=0 then
-        speaker=read_lines(lines(mem.u64(window+0x20)))
+        speaker=read_rows(rows(mem.u64(window+0x20)))
+        if not speaker:gsub("　",""):find("%S") then speaker="" end
     end
     show("message"..number,message..":"..page,text,cells,{speaker=speaker})
 end
 
+-- Where the box draws each answer, from the top down; nil before it has placed any.
+local function answer_places(window,count)
+    local offset,box=PLACES[mem.u32(window+0x318) or -1],mem.u64(window+0x348)
+    if not offset or not box or box==0 then return end
+    local places,any={},false
+    for i=1,count do
+        local data=mem.read(box+offset+(i-1)*12,12)
+        if not data or #data<12 then return end
+        local x,y,angle=string.unpack("<fff",data)
+        if x>-1000 and x<1280 and y>-100 and y<720 and (x~=0 or y~=0) then
+            places[i]={x*1.5,y*1.5,math.rad(angle)}
+            any=true
+        end
+    end
+    return any and places or nil
+end
+
 local function read_choice(number,window,state)
     local last=mem.u64(window+0x70)
-    if state&0x7000==0 or not last or last==0 then return end
-    local answers,cells=read_lines(lines(last))
+    local step=state>>12&7
+    if (step~=OPENING and step~=WAITING) or not last or last==0 then return end
+    local list=rows(last)
+    local places=answer_places(window,#list)
+    local answers,cells=read_rows(list,places)
     if not answers:find("%S") then return end
+    if not places then cells=nil end
     show("choice"..number,last..":"..(mem.u32(window+0x68) or 0),answers,cells,{channel="choice"})
 end
 
