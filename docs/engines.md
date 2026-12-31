@@ -132,5 +132,8 @@ No other script here is known to share an engine with these games. Another title
 
 A few pairs are worth comparing. Metal Gear Solid 2 and 3 (`metal-gear-solid-2`, `metal-gear-solid-3`) work almost identically, each using a `.charset`. Kira Kira renders text the same way as Kimi ga Nozomu Eien at different addresses. The two Littlewitch games, Quartett! and Littlewitch Romanesque, share nothing.
 
-On PSP, `games/psp/bullet-butlers/ULJM05941.lua` reads the drawn glyphs through a cache.
-The numbers on screen index temporary slots, so follow each slot to its stable font index before consulting the character table.
+On PSP, `games/psp/bullet-butlers/ULJM05941.lua` follows a message number to a
+big-endian sequence of font indices and commands. The scenario header has one
+byte length per message. The draw list supplies the speaker and cell positions,
+but can retain the previous message's tail. Names use temporary glyph slots,
+while ruby indexes a separate small font directly.
