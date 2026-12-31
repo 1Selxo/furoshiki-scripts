@@ -13,8 +13,8 @@
       "sha256": "db23de366fb88c15e3ab0236395c6aaa5e94929b66fce8753f1fc7a17bc63818",
       "names": {
         "file": "names-mahoutsukai-no-yoru.zip",
-        "size": 4484,
-        "sha256": "6c0431b149d9e712f434d19cc3d08e24b895736ff563bb158938c4bc3ba492e0"
+        "size": 7340,
+        "sha256": "04cd390d37d25ed24ea2fca9ba6f9d6c5f8f3a89662df4e4021e37aa765b4b69"
       }
     },
     {
@@ -28,8 +28,8 @@
       "sha256": "8cf109aae3b595c1711a5ae3e23f0633b9ada11f59e86908c29d7d10a999465d",
       "names": {
         "file": "names-danganronpa-v3.zip",
-        "size": 28998,
-        "sha256": "3c400267995dd640907dc1b29de4a6bd111141b433bcab9b2e9d2ade9751f103"
+        "size": 43397,
+        "sha256": "d39750007b29049c0f0e739b03fef18a1015f4bbccfa656d7525ecb336dab50c"
       }
     },
     {
@@ -43,8 +43,8 @@
       "sha256": "fdb95f09bdb90e1a02b65171e68aa51c486822ff8aca0b779d4c4fd79314b64d",
       "names": {
         "file": "names-aiyoku-no-eustia.zip",
-        "size": 6927,
-        "sha256": "210dc6edba30f1dfc8bb153b0a360808a8f40d7d11e3e6323dad1328f242e7a2"
+        "size": 10883,
+        "sha256": "6945c56ac4f24be23780f52e9e37b70f15f36e77cee5b47850e4c992f595bcdb"
       }
     },
     {
@@ -58,8 +58,8 @@
       "sha256": "d194e38377f92e4b7211d3c29ec0f1a9813ba2e67fea222810184acf1488ea53",
       "names": {
         "file": "names-apollo-justice-trilogy.zip",
-        "size": 27688,
-        "sha256": "35dd96c1a29ea2f2198451ca3934e4f15b1fac8ba9d0879af609183c3cdf6107"
+        "size": 30373,
+        "sha256": "de481fd5f52c60a87114e91d1c7ed6f7db46c56d57b17ae1a522ffb90bffa972"
       }
     },
     {
@@ -110,12 +110,12 @@
     {
       "id": "0100B880154FC000",
       "title": "ペルソナ５ ザ・ロイヤル (Persona 5 Royal)",
-      "reads": "Dialogue, speaker names, and party chatter, plus choices (untested in-game)",
+      "reads": "Dialogue, speaker names, party chatter, and choices",
       "version": "Japanese Switch 1.0.0",
       "api": 1,
       "file": "0100B880154FC000.lua",
-      "size": 19579,
-      "sha256": "ad5aa24d7cc626455f6476f395fc5f6804e78bff1ee8733f01d45193756a971d"
+      "size": 21854,
+      "sha256": "bca1c7af68f7317dc2f2be9befb88486eee45e26a82179a0f4148543f6a7b85e"
     },
     {
       "id": "0100BB900B5B4000",
@@ -128,8 +128,8 @@
       "sha256": "c90afb41e065ef3026a8874e88509ea97a6c0fe6e38322c6656bd1a55065f9cb",
       "names": {
         "file": "names-dies-irae.zip",
-        "size": 12104,
-        "sha256": "178d46b7f3ffb125e896c4a3aaa78a29ad93499425bc3f382b521b4ca1211da9"
+        "size": 17801,
+        "sha256": "f8f71154731ce31e107e3d4138bc8daae9aa9164663e988d5cef0994113d32f0"
       }
     },
     {
@@ -158,8 +158,8 @@
       "sha256": "6f8573867f1895c29e86056c68cd924cd64a11da5bb66e721a67be83e6933329",
       "names": {
         "file": "names-the-house-in-fata-morgana.zip",
-        "size": 5355,
-        "sha256": "3f042994373d8772c239371c87e0ea2ab638662e394531d49d97d937daa6c6fd"
+        "size": 6197,
+        "sha256": "78c83b9579686a7d982691d2d7d8e3066d1ae8dc3c05747780691fa52a0a51b6"
       }
     },
     {
@@ -173,8 +173,8 @@
       "sha256": "af2ee70d3945b86af3d250a34b21f6ea977272548f79725fcac4ce135a1cb84b",
       "names": {
         "file": "names-phoenix-wright-ace-attorney-trilogy.zip",
-        "size": 22633,
-        "sha256": "bd2217e97e67a8ae8ad2620199fa84d60406e671e0fb4bac3464062ef4e3ba24"
+        "size": 24925,
+        "sha256": "4893295da37bdda629ee4786a6064f9feb607f74da2c7d1e690a03d70ae9cb5a"
       }
     },
     {
@@ -188,8 +188,8 @@
       "sha256": "fb8b38442a9ba58213e0de83a7d9338ef5795effe18d68fc3c1ad68dd6f769bd",
       "names": {
         "file": "names-mahou-shoujo-no-majo-saiban.zip",
-        "size": 5595,
-        "sha256": "33cfc3d15536e4656222819470c923771ee5f72dda5e6acd3675b65545d4dfbb"
+        "size": 7425,
+        "sha256": "3c0c3b5aca5c54ce05a65baced0df712ade21db1c6696d7f4e95a70f9625c253"
       }
     },
     {
@@ -203,8 +203,8 @@
       "sha256": "be6bff06b16b7af48db5e2f761a74b2c6ab4e32b988b670616d1271ede90ecef",
       "names": {
         "file": "names-great-ace-attorney-chronicles.zip",
-        "size": 22097,
-        "sha256": "93a76cac245da0d31af40f7d5ecc670af050a1092cb3242200d4f8430d3f7dc1"
+        "size": 25104,
+        "sha256": "4ee5f6ac2b7e2fd99bf64a441b7a47a47249151e67f3dcadb3fe76003c406e2a"
       }
     },
     {
@@ -218,8 +218,8 @@
       "sha256": "d07948cd69a73c5c687cdc82dc36e80123dec5551cd200022fadc37b7e86eb49",
       "names": {
         "file": "names-the-hundred-line.zip",
-        "size": 5690,
-        "sha256": "74f5b40ba21c022d195c49ac6a72839ff94f2aec63cb1ec6e779431f35a1c558"
+        "size": 8937,
+        "sha256": "7cd28af130ef0597225cc6a03e138b02b4b14bb320448508c48a1d1ee40d2384"
       }
     },
     {
@@ -240,8 +240,8 @@
       ],
       "names": {
         "file": "names-steins-gate.zip",
-        "size": 9780,
-        "sha256": "fd0a6fe8ead160140bfd06809f2d88d08ee4e4e5ff19932af480fca6411cb54c"
+        "size": 15659,
+        "sha256": "6be1f2707c9e1393597765e125c1aaca41a39b8303a8c0c0f5cd7c51854a12c0"
       }
     },
     {
@@ -270,8 +270,8 @@
       "sha256": "aef600d2c8d0ac2c03257171ce6ce1be90eb6312a526468908912d187dc5ffa8",
       "names": {
         "file": "names-muv-luv.zip",
-        "size": 13204,
-        "sha256": "f44a7b12dbfff6d8ab13594c7bf2ac7f24ae6b55a760db512bc0bfd874290639"
+        "size": 17117,
+        "sha256": "ee0fcb8f5f2f6158c9b67cabb0fe3769d224c367300f6b627e1889dc43022804"
       }
     }
   ]
