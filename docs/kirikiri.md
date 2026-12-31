@@ -49,3 +49,41 @@ page input. After integration, follow [the live checks](checking.md) for each
 game. Verify a new game, a loaded save, speakers followed by narration, wrapped
 text, choice navigation, hidden windows and backlog. Record real `watch`,
 `lookups`, `lookups --none` and replay results before requesting a merge.
+
+## Per-game notes
+
+Each README links to its standalone Lua script. The notes describe the installed Japanese versions with the English patch archives removed. Source references use one-based lines in the local CP932 scripts, including blank lines and comments. A tag count describes source occurrences, including mutually exclusive branches. It does not establish reachability or runtime behavior.
+
+| Game | First debugging target |
+| --- | --- |
+| [Cara the Bloodlord](../games/kirikiri/cara-the-bloodlord/README.md) | Movie scenario jumps and voice-independent name plates |
+| [Kangoku Senkan 3](../games/kirikiri/kangoku-senkan-3/README.md) | Map entry versus linked story answers |
+| [Kangoku Senkan Premium Box](../games/kirikiri/kangoku-senkan-premium-box/README.md) | Parameterized waits, movie scripts and empty names |
+| [Ochiru Hitozuma](../games/kirikiri/ochiru-hitozuma/README.md) | Free line mode and a conditional six-candidate menu |
+| [Taimanin Asagi Premium Box](../games/kirikiri/taimanin-asagi-premium-box/README.md) | Six stories, flag-dependent choices and subgame dispatch |
+| [Taimanin Kurenai](../games/kirikiri/taimanin-kurenai/README.md) | Compact multi-character ruby and automatic indentation |
+| [Taimanin Murasaki Kunoichi Kairai Dorei ni Otsu](../games/kirikiri/taimanin-murasaki/README.md) | Main story versus sample, subgame and smaller canvas |
+| [Taimanin Yukikaze Animation](../games/kirikiri/taimanin-yukikaze-animation/README.md) | Map transitions and a separate animated scenario |
+| [The Gang Rape Club](../games/kirikiri/the-gang-rape-club/README.md) | Wide text that remains on screen over several waits |
+| [Witch of Steel Annerose](../games/kirikiri/witch-of-steel-annerose/README.md) | Five visible links with repeated jump targets |
+
+## Following a KiriKiri 2 page
+
+The eight KiriKiri 2 builds share a useful split between scenario commands and rendering. These are **source locations** for debugging. The two KiriKiri Z builds use different line-mode and rendering code described in their own notes.
+
+| Trace point | 1024 × 768 builds | 800 × 600 builds |
+| --- | ---: | ---: |
+| `MessageLayer.tjs` · `clear` | 639 | 511 |
+| `processCh` / `setRuby` | 1,235 / 2,508 | 1,103 / 2,360 |
+| `beginHyperLink` / `setFocusToLink` | 1,640 / 2,249 | 1,508 / 2,104 |
+| `restore` | 2,830 | 2,678 |
+| `MainWindow.tjs` · `waitClick` | 3,819 | 3,810 |
+| `showHistory` / `hideHistory` | 2,364 / 2,376 | 2,355 / 2,367 |
+| `hideMessageLayerByUser` | 3,034 | 3,025 |
+| `restoreBookMark` | 2,236 | 2,227 |
+
+Both files live under `system/`. Follow the active layer across the name draw, dialogue draw and click wait. Compare one manual advance with one auto advance. A voice event can occur on either side of the wait. Commit only the completed visible text and retire its cells on erase. A name plate can be hidden in wide mode, so check visibility separately from the name macro.
+
+For choices, the scripts currently discard the prompt. The game draws it before the links. If the core can distinguish it, give it a separate window so it remains readable without shifting the answer indices. Match focus to the visible link order before calling `reader.cursor`. Do not use the jump target as the key.
+
+The current `on_state_loaded` handler covers emulator state loads. Check whether an ordinary in-game bookmark restore produces that callback. If it does not, use a core restore signal to reset stale page state. Treat a temporary history overlay differently. Clear the layout while covered and restore it without recounting the line.
