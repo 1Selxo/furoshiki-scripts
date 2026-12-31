@@ -108,6 +108,16 @@
       }
     },
     {
+      "id": "0100B880154FC000",
+      "title": "ペルソナ５ ザ・ロイヤル (Persona 5 Royal)",
+      "reads": "Dialogue, speaker names, and party chatter, plus choices (untested in-game)",
+      "version": "Japanese Switch 1.0.0",
+      "api": 1,
+      "file": "0100B880154FC000.lua",
+      "size": 19579,
+      "sha256": "ad5aa24d7cc626455f6476f395fc5f6804e78bff1ee8733f01d45193756a971d"
+    },
+    {
       "id": "0100BB900B5B4000",
       "title": "Dies irae ～Amantes amentes～",
       "reads": "Dialogue, narration, speakers, furigana, and choices",

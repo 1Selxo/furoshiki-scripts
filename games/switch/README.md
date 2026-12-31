@@ -1,6 +1,6 @@
 # Nintendo Switch
 
-17 games. Made by tools/build-lists.py from the scripts' header lines.
+18 games. Made by tools/build-lists.py from the scripts' header lines.
 
 | Folder | Title | ID | What is read |
 | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | [mahou-shoujo-no-majo-saiban](mahou-shoujo-no-majo-saiban/) | 魔法少女ノ魔女裁判 (Magical Girl Witch Trials) | [0100D20026E02000](mahou-shoujo-no-majo-saiban/0100D20026E02000.lua) | Dialogue, speakers, and furigana |
 | [mahoutsukai-no-yoru](mahoutsukai-no-yoru/) | 魔法使いの夜 (Witch on the Holy Night) | [010012A017F18000](mahoutsukai-no-yoru/010012A017F18000.lua) | Narration and dialogue, with furigana |
 | [muv-luv](muv-luv/) | マブラヴ (Muv-Luv Remastered) | [0100F3F01D6EE000](muv-luv/0100F3F01D6EE000.lua) | Dialogue, narration, speakers, and choices |
+| [persona-5-royal](persona-5-royal/) | ペルソナ５ ザ・ロイヤル (Persona 5 Royal) | [0100B880154FC000](persona-5-royal/0100B880154FC000.lua) | Dialogue, speaker names, and party chatter, plus choices (untested in-game) |
 | [phoenix-wright-ace-attorney-trilogy](phoenix-wright-ace-attorney-trilogy/) | 逆転裁判123 成歩堂セレクション (Phoenix Wright: Ace Attorney Trilogy) | [0100CB000A142000](phoenix-wright-ace-attorney-trilogy/0100CB000A142000.lua) | Dialogue (all three games) |
 | [star-ocean-2r](star-ocean-2r/) | スターオーシャン セカンドストーリーR (STAR OCEAN THE SECOND STORY R) | [010065301A2E0000](star-ocean-2r/010065301A2E0000.lua) | Dialogue, speakers, choices, captions, system messages, and party chat |
 | [steins-gate](steins-gate/) | STEINS;GATE ELITE | [0100F160092D2000](steins-gate/0100F160092D2000.lua) | Dialogue, narration, speakers, furigana, and phone emails |
