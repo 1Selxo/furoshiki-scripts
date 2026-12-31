@@ -2,7 +2,7 @@ name: Update the script lists
 on:
   push:
     branches: [main]
-    paths: ["games/**", "tools/build-lists.py", "tools/index.py"]
+    paths: ["games/**", "engines/**", "tools/build-lists.py", "tools/index.py"]
 permissions:
   contents: write
 concurrency: lists

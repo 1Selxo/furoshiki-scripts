@@ -28,11 +28,13 @@ EMPTY = ("saturn",)
 
 
 def wanted():
-    """{scripts/<console>/<name>: bytes} that games/ makes, and the problems found."""
+    """{scripts/<console>/<name>: bytes} that games/ and engines/ make, and the problems found."""
     out, problems = {}, []
-    for console in sorted(p for p in (ROOT / "games").iterdir() if p.is_dir()):
+    # A console with an engine script alone has no folder in games/.
+    names = sorted({p.name for top in ("games", "engines") for p in (ROOT / top).glob("*") if p.is_dir()})
+    for console in (ROOT / "games" / name for name in names):
         files = {}
-        for game in sorted(p for p in console.iterdir() if p.is_dir()):
+        for game in sorted(p for p in console.glob("*") if p.is_dir()):
             for path in sorted(p for p in game.iterdir() if p.is_file()):
                 # Notes, and recordings that test a script (docs/recordings.md): not installed.
                 if path.name.endswith((".md", ".rec")):
