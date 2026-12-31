@@ -98,7 +98,7 @@ List the files on the disc or in the installed game first. They tell you more th
 
 ## KiriKiri (PC)
 
-- [Lilith KAG parser](../engines/kirikiri/kirikiri-lilith/README.md) (untested in game). These KiriKiri 2 games use name and choice macros. The two Z builds use standalone bracketed names and a sequence of choice tags.
+- [Standalone Lilith scripts](kirikiri.md) (untested in game). These KiriKiri 2 games use name and choice macros. The two Z builds use standalone bracketed names and a sequence of choice tags.
 - Use Furoshiki's `Identify::Kirikiri::Start` and `IdOf` on the executable. The ID also depends on the starting archive, so the same executable name can have several IDs.
 
 ## KAG3 / Kirikiri port (PS2)
