@@ -1,6 +1,6 @@
 -- reader: title ペルソナ５ ザ・ロイヤル (Persona 5 Royal)
 -- reader: version Japanese Switch 1.0.0
--- reader: reads Dialogue, speakers and party chatter; choices (not yet tested in the game)
+-- reader: reads Dialogue, speaker names, and party chatter, plus choices (untested in-game)
 -- reader: no hooks
 -- Character map adapted from 0xDC00/scripts, Persona 5 Royal by
 -- Koukdw & [DC] and libPCAtlus.js. https://github.com/0xDC00/scripts
