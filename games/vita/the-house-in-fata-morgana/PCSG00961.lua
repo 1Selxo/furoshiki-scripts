@@ -1,10 +1,11 @@
 -- reader: no hooks
 -- reader: api 1
 -- reader: title ファタモルガーナの館 -COLLECTED EDITION- (The House in Fata Morgana)
--- reader: reads Story narration and dialogue
+-- reader: reads Narration, dialogue, and furigana
 -- reader: version PCSG00961, 1.00 (Japan)
 -- HuneX keeps the byte count immediately before the live Shift-JIS message.
 -- EC 4E followed by @p selects the centered line. EC 4D inserts a pause.
+-- Furigana is <reading>base|, as in 時計仕掛けのレイライン (PCSG01015), a game of the same engine.
 -- The opening credits, menu labels and illustrated captions are pictures.
 -- Names, choices and other window styles are not read.
 
@@ -40,10 +41,32 @@ reader.on_frame(function()
     local body = centered and raw:sub(5) or raw
     body = body:gsub("\xEC\x4D", "")
     local line = text.sjis(body)
-    if not line or line == "" or line:find("[@<>|]") then return hide() end
+    if not line or line == "" then return hide() end
 
     -- The second-person marker is expanded by the game after this buffer.
     line = line:gsub("＊Ｂ", "あなた")
+
+    -- Take the readings out of the line. Their offsets count drawn characters,
+    -- so a row break (^) is left out. A reading of dots is an emphasis mark.
+    local plain, readings, drawn, pos = {}, {}, 0, 1
+    local function add(s)
+        plain[#plain + 1] = s
+        drawn = drawn + text.len((s:gsub("%^", "")))
+    end
+    while true do
+        local first, final, reading, base = line:find("<([^<>|]+)>([^<>|]+)|", pos)
+        if not first then break end
+        add(line:sub(pos, first - 1))
+        local at = drawn
+        add(base)
+        if (reading:gsub("・", "")) ~= "" then
+            readings[#readings + 1] = { at, drawn - at, reading }
+        end
+        pos = final + 1
+    end
+    add(line:sub(pos))
+    line = table.concat(plain)
+    if line:find("[@<>|]") then return hide() end
 
     -- The centered text sits just to the left of screen center to leave
     -- space for the advance prompt. Round each edge separately.
@@ -74,8 +97,11 @@ reader.on_frame(function()
             parts = {}
         end
         if #cells <= start then return hide() end
-        local window = "story" .. (#parts + 1)
-        reader.emit{ window = window, text = line:sub(utf8.offset(line, start + 1)) }
+        local window, ruby = "story" .. (#parts + 1), {}
+        for _, r in ipairs(readings) do
+            if r[1] >= start then ruby[#ruby + 1] = { r[1] - start, r[2], r[3] } end
+        end
+        reader.emit{ window = window, text = line:sub(utf8.offset(line, start + 1)), ruby = ruby }
         parts[#parts + 1] = { window = window, finish = #cells }
     end
     local first = 1
