@@ -7,6 +7,8 @@ if reader.build_id ~= "F990FA5B" then error("SLPS-01690: unexpected build") end
 
 -- A page ends when the scenario interpreter consumes %KW:. Window numbers
 -- select the upper/lower box, while #WINDOW's last parameter selects its side.
+-- %LF: ends every row. A row holds eleven characters, the speaker's name included, and a
+-- word goes on in the next one: a full row is joined to it, a shorter one ends a line.
 -- A new #MESSAGE can reuse a window without repeating its #WINDOW command.
 local current
 local function clear()
@@ -30,19 +32,23 @@ local function show(pc)
 
     local x = side == "2" and 120 or 26
     local y = window == "1" and 18 or 138
-    local cells, col = {}, #name//2
+    local cells, chars, col = {}, {}, #name//2
     for _, code in utf8.codes(text.sjis(body)) do
         if code == 10 then
-            cells[#cells+1] = false
+            if col < 11 then
+                cells[#cells+1] = false
+                chars[#chars+1] = "\n"
+            end
             col, y = 0, y+17
         else
             if code < 128 or col >= 12 or y > 220 then return end
             cells[#cells+1] = {x + col*16, y, 16, 16}
+            chars[#chars+1] = utf8.char(code)
             col = col+1
         end
     end
     if #cells == 0 then return end
-    reader.emit{window="story", text=text.sjis(body), speaker=text.sjis(name)}
+    reader.emit{window="story", text=table.concat(chars), speaker=text.sjis(name)}
     reader.layout("story", {space={320,240}, glyphs=cells})
 end
 
